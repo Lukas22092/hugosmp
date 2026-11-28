@@ -1,0 +1,5 @@
+# Azalea 26.3 (upstream git) uses the new generic-const-item trait solver.
+# This project already requires nightly Rust; keep the flag local to the repo
+# so plain `cargo run` works.
+[build]
+rustflags = ["-Znext-solver=globally"]

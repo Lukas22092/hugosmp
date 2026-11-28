@@ -1,0 +1,12 @@
+[package]
+name = "mc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Azalea 0.16.0 on crates.io speaks MC 26.1 (protocol 775). Swofty's current
+# release speaks MC 26.3 (protocol 777), so pin the upstream 26.3 commit.
+azalea = { git = "https://github.com/azalea-rs/azalea.git", rev = "4e1b325e089efe137e23cf13522c335ea7907531" }
+eyre = "0.6"
+parking_lot = "0.12"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
