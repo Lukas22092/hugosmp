@@ -1,32 +1,2065 @@
+                                   ▄     ount=1 name="SpruceTrapdoor"
+  █▀▀█ █▀▀█ █▀▀█ █▀▀▄ █▀▀▀ █▀▀█ █▀▀█ █▀▀█ate count=1 name="SprucePressurePlate"
+  █  █ █  █ █▀▀▀ █  █ █    █  █ █  █ █▀▀▀nt=1 name="SpruceButton"
+  ▀▀▀▀ █▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ name="BirchLog"
+container=2 slot=27 kind=BirchWood count=1 name="BirchWood"
+  Session   Buy order code checkdBirchLog count=1 name="StrippedBirchLog"
+  Continue  opencode -s ses_dcd19c7bfffeTrw7SiSSu4Q62le="StrippedBirchWood"
+container=2 slot=30 kind=BirchPlanks count=1 name="BirchPlanks"
+╭─ mc  main !2  v1.102.0-nightly 24m30s 
+╰─❯ c,ear#   
+zsh: command not found: c,ear#
+╭─ mc  main !2  v1.102.0-nightly ✗ 127 
+╰─❯ clear 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+╭─ mc  main !2  v1.102.0-nightly 
+╰─❯ cargo run --release                 
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling libc v0.2.191
+   Compiling cfg-if v1.0.5
+   Compiling pin-project-lite v0.2.18
+   Compiling serde_core v1.0.229
+   Compiling serde v1.0.229
+   Compiling typenum v1.20.1
+   Compiling getrandom v0.4.3
+   Compiling futures-core v0.3.34
+   Compiling rand_core v0.10.1
+   Compiling portable-atomic v1.15.0
+   Compiling smallvec v1.16.6
+   Compiling memchr v2.8.3
+   Compiling autocfg v1.5.1
+   Compiling version_check v0.9.5
+   Compiling critical-section v1.2.0
+   Compiling futures-io v0.3.34
+   Compiling zeroize v1.9.2
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling num-traits v0.2.19
+   Compiling itoa v1.0.19
+   Compiling thiserror v2.0.21
+   Compiling equivalent v1.0.3
+   Compiling once_cell v1.21.4
+   Compiling stable_deref_trait v1.2.1
+   Compiling crossbeam-utils v0.8.23
+   Compiling tracing-core v0.1.36
+   Compiling slab v0.4.12
+   Compiling generic-array v0.14.7
+   Compiling bytes v1.12.2
+   Compiling hashbrown v0.17.2
+   Compiling bitflags v2.13.2
+   Compiling jobserver v0.1.35
+   Compiling hybrid-array v0.4.15
+   Compiling find-msvc-tools v0.1.15
+   Compiling parking v2.2.1
+   Compiling zmij v1.0.23
+   Compiling shlex v2.0.1
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling cc v1.11.3
+   Compiling mio v1.2.5
+   Compiling socket2 v0.6.5
+   Compiling utf_types v1.0.0
+   Compiling indexmap v2.14.2
+   Compiling litemap v0.8.3
+   Compiling winnow v1.0.5
+   Compiling writeable v0.6.4
+   Compiling utf8_iter v1.1.0
+   Compiling digest v0.10.7
+   Compiling icu_normalizer_data v2.4.0
+   Compiling icu_properties_data v2.4.0
+   Compiling fs_extra v1.3.0
+   Compiling cmake v0.1.58
+   Compiling const-oid v0.10.3
+   Compiling crc32fast v1.5.6
+   Compiling synstructure v0.14.0
+   Compiling futures-sink v0.3.34
+   Compiling serde_json v1.0.154
+   Compiling toml_datetime v1.1.3+spec-1.1.0
+   Compiling toml_parser v1.1.7+spec-1.1.0
+   Compiling pkg-config v0.3.34
+   Compiling dunce v1.0.5
+   Compiling md-5 v0.10.6
+   Compiling crypto-common v0.2.2
+   Compiling cmov v0.5.4
+   Compiling fastrand v2.5.0
+   Compiling aws-lc-sys v0.47.0
+   Compiling toml_edit v0.25.21+spec-1.1.0
+   Compiling atomic-waker v1.1.2
+   Compiling simd-adler32 v0.3.10
+   Compiling percent-encoding v2.3.2
+   Compiling adler2 v2.0.1
+   Compiling miniz_oxide v0.9.1
+   Compiling futures-lite v2.6.1
+   Compiling tracing-attributes v0.1.31
+   Compiling serde_derive v1.0.229
+   Compiling zerofrom-derive v0.1.8
+   Compiling thiserror-impl v2.0.21
+   Compiling yoke-derive v0.8.4
+   Compiling zerovec-derive v0.11.7
+   Compiling displaydoc v0.2.7
+   Compiling tracing v0.1.44
+   Compiling zerofrom v0.1.8
+   Compiling tokio-macros v2.7.2
+   Compiling futures-macro v0.3.34
+   Compiling bevy_macro_utils v0.20.1
+   Compiling yoke v0.8.4
+   Compiling ctutils v0.4.8
+   Compiling uuid v1.29.3
+   Compiling zerovec v0.11.9
+   Compiling zerotrie v0.2.5
+   Compiling tokio v1.54.1
+   Compiling futures-channel v0.3.34
+   Compiling event-listener v5.4.2
+   Compiling concurrent-queue v2.5.0
+   Compiling tinystr v0.8.5
+   Compiling potential_utf v0.1.6
+   Compiling icu_locale_core v2.4.0
+   Compiling icu_collections v2.4.0
+   Compiling simdutf8 v0.1.5
+   Compiling zlib-rs v0.6.9
+   Compiling azalea-buf-macros v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling unicode-segmentation v1.13.3
+   Compiling log v0.4.35
+   Compiling futures-task v0.3.34
+   Compiling convert_case v0.10.0
+   Compiling futures-util v0.3.34
+   Compiling simd_cesu8 v1.2.0
+   Compiling icu_provider v2.4.0
+   Compiling event-listener-strategy v0.5.4
+   Compiling simdnbt-derive v0.10.0
+   Compiling icu_properties v2.4.0
+   Compiling icu_normalizer v2.4.0
+   Compiling hashbrown v0.16.1
+   Compiling flate2 v1.1.11
+   Compiling typeid v1.0.3
+   Compiling spin v0.12.3
+   Compiling unicode-xid v0.2.6
+   Compiling aws-lc-rs v1.19.0
+   Compiling foldhash v0.2.0
+   Compiling byteorder v1.5.0
+   Compiling bevy_platform v0.20.1
+   Compiling simdnbt v0.10.0
+   Compiling derive_more-impl v2.1.1
+   Compiling idna_adapter v1.2.2
+   Compiling async-channel v2.5.0
+   Compiling form_urlencoded v1.2.3
+   Compiling block-buffer v0.12.1
+   Compiling num-integer v0.1.47
+   Compiling thread_local v1.1.10
+   Compiling rustversion v1.0.23
+   Compiling core-foundation-sys v0.8.7
+   Compiling rustc-hash v2.1.3
+   Compiling mutants v0.0.3
+   Compiling erased-serde v0.4.11
+   Compiling unsynn v0.3.0
+   Compiling digest v0.11.3
+   Compiling azalea-buf v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling idna v1.1.0
+   Compiling ipnet v2.12.2
+   Compiling http v1.5.0
+   Compiling slotmap v1.1.1
+   Compiling disqualified v1.1.0
+   Compiling async-task v4.7.1
+   Compiling base64ct v1.8.3
+   Compiling zerocopy v0.8.66
+   Compiling pem-rfc7468 v1.0.0
+   Compiling derive_more v2.1.1
+   Compiling http-body v1.1.0
+   Compiling async-executor v1.14.1
+   Compiling bevy_utils v0.20.1
+   Compiling variadics_please v2.0.0
+   Compiling url v2.5.9
+   Compiling bevy_reflect_derive v0.20.1
+   Compiling bevy_ecs_macro_logic v0.20.1
+   Compiling assert_type_match v0.1.1
+   Compiling crossbeam-queue v0.3.14
+   Compiling rustls-pki-types v1.16.0
+   Compiling httparse v1.10.1
+   Compiling untrusted v0.9.0
+   Compiling downcast-rs v2.0.2
+   Compiling scopeguard v1.2.0
+   Compiling rustls v0.23.46
+   Compiling bevy_ptr v0.20.1
+   Compiling objc2 v0.6.5
+   Compiling arrayvec v0.7.8
+   Compiling bevy_ecs_macros v0.20.1
+   Compiling bevy_tasks v0.20.1
+   Compiling castaway v0.2.4
+   Compiling der v0.8.3
+   Compiling bevy_reflect v0.20.1
+   Compiling core-foundation v0.10.1
+   Compiling num-bigint v0.4.8
+   Compiling azalea-registry-macros v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling cpufeatures v0.3.1
+   Compiling getrandom v0.2.17
+   Compiling chacha20 v0.10.2
+   Compiling cfg_aliases v0.2.2
+   Compiling nonmax v0.5.5
+   Compiling semver v1.0.28
+   Compiling tower-service v0.3.3
+   Compiling thiserror v1.0.69
+   Compiling objc2-encode v4.1.0
+   Compiling fixedbitset v0.5.9
+   Compiling static_assertions v1.1.0
+   Compiling subtle v2.6.1
+   Compiling bumpalo v3.20.4
+   Compiling try-lock v0.2.5
+   Compiling cpubits v0.1.1
+   Compiling want v0.3.2
+   Compiling compact_str v0.10.0
+   Compiling ppv-lite86 v0.2.21
+   Compiling rustc_version v0.4.1
+   Compiling nix v0.32.0
+   Compiling rand v0.10.4
+   Compiling rand_core v0.6.4
+   Compiling bevy_ecs v0.20.1
+   Compiling spki v0.8.1
+   Compiling azalea-registry v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling thiserror-impl v1.0.69
+   Compiling inout v0.2.6
+   Compiling hyper v1.13.0
+   Compiling rand_chacha v0.3.1
+   Compiling cipher v0.5.2
+   Compiling crc32c v0.6.9
+   Compiling block2 v0.6.2
+   Compiling azalea-language v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling crypto-bigint v0.7.11
+   Compiling num-rational v0.4.2
+   Compiling security-framework-sys v2.17.0
+   Compiling num-iter v0.1.46
+   Compiling chrono v0.4.45
+   Compiling num-complex v0.4.6
+   Compiling sync_wrapper v1.0.2
+   Compiling base64 v0.23.1
+   Compiling tower-layer v0.3.3
+   Compiling simple_asn1 v0.5.4
+   Compiling hyper-util v0.1.21
+   Compiling crypto-primes v0.7.2
+   Compiling tower v0.5.3
+   Compiling num v0.4.3
+   Compiling security-framework v3.7.0
+   Compiling dispatch2 v0.3.1
+   Compiling azalea-chat v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling rand v0.8.8
+   Compiling pkcs8 v0.11.0
+   Compiling pkcs1 v0.8.0
+   Compiling sha2 v0.11.2
+   Compiling signature v3.0.0
+   Compiling hmac v0.13.0
+   Compiling ryu v1.0.23
+   Compiling rsa v0.10.0
+   Compiling serde_urlencoded v0.7.1
+   Compiling ctrlc v3.5.3
+   Compiling rsa_public_encrypt_pkcs1 v0.4.0
+   Compiling tower-http v0.6.11
+   Compiling cfb8 v0.9.1
+   Compiling aes v0.9.4
+   Compiling sha1 v0.11.0
+   Compiling lock_api v0.5.0
+   Compiling http-body-util v0.1.5
+   Compiling md-5 v0.11.0
+   Compiling num-bigint v0.5.1
+   Compiling bevy_derive v0.20.1
+   Compiling parking_lot_core v0.10.0
+   Compiling nohash-hasher v0.2.0
+   Compiling parking_lot_core v0.9.12
+   Compiling parking_lot v0.13.0
+   Compiling azalea-block-macros v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling aho-corasick v1.1.5
+   Compiling crossbeam-epoch v0.9.21
+   Compiling azalea-crypto v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling array-const-fn-init v0.1.1
+   Compiling regex-syntax v0.8.12
+   Compiling system-configuration-sys v0.6.0
+   Compiling either v1.19.0
+   Compiling prefix-trie v0.10.2
+   Compiling azalea-block v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling lock_api v0.4.14
+   Compiling azalea-inventory-macros v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling regex-automata v0.4.19
+   Compiling async-trait v0.1.92
+   Compiling crossbeam-channel v0.5.17
+   Compiling heck v0.5.0
+   Compiling tinyvec v1.13.3
+   Compiling data-encoding v2.11.1
+   Compiling hickory-proto v0.26.4
+   Compiling azalea-core v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling bevy_app v0.20.1
+   Compiling enum-as-inner v0.7.0
+   Compiling parking_lot v0.12.5
+   Compiling lazy_static v1.5.1
+   Compiling tagptr v0.2.0
+   Compiling sharded-slab v0.1.7
+   Compiling moka v0.12.16
+   Compiling system-configuration v0.8.0
+   Compiling hickory-net v0.26.4
+   Compiling matchers v0.2.0
+   Compiling futures-executor v0.3.34
+   Compiling tracing-log v0.2.0
+   Compiling nu-ansi-term v0.50.3
+   Compiling resolv-conf v0.7.6
+   Compiling tracing-subscriber v0.3.23
+   Compiling hickory-resolver v0.26.4
+   Compiling futures v0.3.34
+   Compiling socks5-impl v0.10.3
+   Compiling azalea-brigadier v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling tokio-util v0.7.20
+   Compiling azalea-protocol-macros v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling azalea-client v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling bevy_log v0.20.1
+   Compiling bevy_time v0.20.1
+   Compiling regex v1.13.2
+   Compiling async-compat v0.2.7
+   Compiling eyre v0.6.14
+   Compiling minecraft_folder_path v0.1.2
+   Compiling azalea v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling num-format v0.4.4
+   Compiling indenter v0.3.4
+   Compiling radix-heap v0.4.2
+   Compiling azalea-world v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling rustls-webpki v0.103.17
+   Compiling tokio-rustls v0.26.6
+   Compiling rustls-platform-verifier v0.7.1
+   Compiling hyper-rustls v0.27.10
+   Compiling reqwest v0.13.5
+   Compiling azalea-auth v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling azalea-inventory v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling azalea-entity v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling azalea-protocol v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling azalea-physics v0.16.0+mc26.3 (https://github.com/azalea-rs/azalea.git?rev=4e1b325e089efe137e23cf13522c335ea7907531#4e1b325e)
+   Compiling mc v0.1.0 (/Users/lukas/Documents/mc)
+warning: fields `item`, `amount`, `order_price_per_item`, and `auction_price_per_item` are never read
+  --> src/communication.rs:21:5
+   |
+20 | pub struct Order {
+   |            ----- fields in this struct
+21 |     item: &'static str,
+   |     ^^^^
+22 |     amount: u64,
+   |     ^^^^^^
+23 |     /// none if the price has not been resolved yet
+24 |     order_price_per_item: Option<u64>,
+   |     ^^^^^^^^^^^^^^^^^^^^
+25 |     /// none if the price has not been resolved yet
+26 |     auction_price_per_item: Option<u64>,
+   |     ^^^^^^^^^^^^^^^^^^^^^^
+   |
+note: `item`, `amount`, `order_price_per_item`, and `auction_price_per_item` are used in the expansion of the derive macro `Clone`, but this is intentionally ignored during dead code analysis
+  --> src/communication.rs:19:10
+   |
+19 | #[derive(Clone)]
+   |          ^^^^^
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: enum `OrderPriceStrategy` is never used
+  --> src/communication.rs:42:10
+   |
+42 | pub enum OrderPriceStrategy {
+   |          ^^^^^^^^^^^^^^^^^^
+
+warning: `mc` (bin "mc") generated 2 warnings
+    Finished `release` profile [optimized] target(s) in 12m 36s
+     Running `target/release/mc`
+2026-12-01T19:14:43.934581Z ERROR azalea_client::plugins::connection: Error reading packet: Error reading packet server_data (id 88): couldn't convert nbt to chat message
+ContainerSetContent 0 content (46 slots): [
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Present(
+        ItemStackData {
+            kind: ChainmailHelmet,
+            count: 1,
+            component_patch: {
+                Trim,
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: ChainmailChestplate,
+            count: 1,
+            component_patch: {
+                Trim,
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: ChainmailLeggings,
+            count: 1,
+            component_patch: {
+                Trim,
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: ChainmailBoots,
+            count: 1,
+            component_patch: {
+                Trim,
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: WheatSeeds,
+            count: 1,
+            component_patch: {
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Rabbit,
+            count: 1,
+            component_patch: {
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: RabbitHide,
+            count: 1,
+            component_patch: {
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Dandelion,
+            count: 1,
+            component_patch: {
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Apple,
+            count: 14,
+            component_patch: {
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Cornflower,
+            count: 1,
+            component_patch: {
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: String,
+            count: 4,
+            component_patch: {},
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Present(
+        ItemStackData {
+            kind: StoneSword,
+            count: 1,
+            component_patch: {
+                Damage,
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StonePickaxe,
+            count: 1,
+            component_patch: {
+                CustomData,
+            },
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+]
+ContainerSetSlot 0 slot 45 updated: Empty
+spawned
+opened OpenScreen: id=1, title=Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: None, underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "\u{f80e}ꐸ" })
+ContainerSetContent 1 content (90 slots): [
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                Lore,
+                CustomName,
+            },
+        },
+    ),
+    Empty,
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                Lore,
+                CustomName,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Empty,
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                Lore,
+                CustomName,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: WheatSeeds,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Rabbit,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: RabbitHide,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Dandelion,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Apple,
+            count: 14,
+            component_patch: {
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Cornflower,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: String,
+            count: 4,
+            component_patch: {},
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Present(
+        ItemStackData {
+            kind: StoneSword,
+            count: 1,
+            component_patch: {
+                Damage,
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StonePickaxe,
+            count: 1,
+            component_patch: {
+                CustomData,
+            },
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+]
+ContainerSetSlot 0 slot 45 updated: Empty
+received OpenScreen: id=1, title=Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: None, underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "\u{f80e}ꐸ" })
+received ContainerSetContent for container 1 (90 slots)
+container=1 slot=45 kind=Paper count=1 name="Aktualisieren"
+container=1 slot=46 kind=Paper count=1 name="Suche"
+container=1 slot=48 kind=Paper count=1 name="Vorherige Seite"
+container=1 slot=49 kind=Paper count=1 name="Filter"
+container=1 slot=50 kind=Paper count=1 name="Nächste Seite"
+container=1 slot=52 kind=Paper count=1 name="Deine Orders"
+container=1 slot=53 kind=Paper count=1 name="Order erstellen"
+container=1 slot=54 kind=WheatSeeds count=1 name="WheatSeeds"
+container=1 slot=55 kind=Rabbit count=1 name="Rabbit"
+container=1 slot=56 kind=RabbitHide count=1 name="RabbitHide"
+container=1 slot=57 kind=Dandelion count=1 name="Dandelion"
+container=1 slot=58 kind=Apple count=14 name="Apple"
+container=1 slot=59 kind=Cornflower count=1 name="Cornflower"
+container=1 slot=60 kind=String count=4 name="String"
+container=1 slot=81 kind=StoneSword count=1 name="StoneSword"
+container=1 slot=82 kind=StonePickaxe count=1 name="StonePickaxe"
+>>> clicking "Order erstellen" at slot 53
+ContainerSetSlot 1 slot 0 updated: Present(
+    ItemStackData {
+        kind: RabbitFoot,
+        count: 1,
+        component_patch: {
+            CustomName,
+            CustomData,
+            Lore,
+        },
+    },
 )
-container=1 slot=0 kind=RabbitFoot count=1
-  CustomName: CustomName { name: Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Order von Danielo8" }) }
-  Lore: Lore { lines: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$1.000" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Preis pro Stück: " }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Geliefert" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "64 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "1" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Ausgezahlt" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$64.000 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$1.000" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote zu liefern" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Danielo8 " })], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Klicke, um " })] }
-container=1 slot=1 kind=RabbitFoot count=1
-  CustomName: CustomName { name: Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Order von froggy199" }) }
-  Lore: Lore { lines: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$501" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Preis pro Stück: " }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Geliefert" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "256 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "9" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Ausgezahlt" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$128.256 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$4.509" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote zu liefern" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "froggy199 " })], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Klicke, um " })] }
-container=1 slot=2 kind=RabbitFoot count=1
-  CustomName: CustomName { name: Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Order von LukasIgel123" }) }
-  Lore: Lore { lines: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$500" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Preis pro Stück: " }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Geliefert" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "64 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "23" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Ausgezahlt" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$32.000 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$11.500" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote zu liefern" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "LukasIgel123 " })], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Klicke, um " })] }
-container=1 slot=3 kind=RabbitFoot count=1
-  CustomName: CustomName { name: Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Order von .Increasedbee176" }) }
-  Lore: Lore { lines: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$100" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Preis pro Stück: " }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Geliefert" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "100 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "0" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Ausgezahlt" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$10.000 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$0" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote zu liefern" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: ".Increasedbee176 " })], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Klicke, um " })] }
-container=1 slot=4 kind=RabbitFoot count=1
-  CustomName: CustomName { name: Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Order von PeppoX2" }) }
-  Lore: Lore { lines: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$42" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Preis pro Stück: " }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Geliefert" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "500 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "46" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Ausgezahlt" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$21.000 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$1.932" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote zu liefern" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "PeppoX2 " })], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Klicke, um " })] }
-container=1 slot=5 kind=RabbitFoot count=1
-  CustomName: CustomName { name: Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Order von Powerhius" }) }
-  Lore: Lore { lines: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$11" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Preis pro Stück: " }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Geliefert" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "3,000 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "4" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Ausgezahlt" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$33.000 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$44" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote zu liefern" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Powerhius " })], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Klicke, um " })] }
-container=1 slot=6 kind=RabbitFoot count=1
-  CustomName: CustomName { name: Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Order von TheBoss250250" }) }
-  Lore: Lore { lines: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$10" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Preis pro Stück: " }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Geliefert" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "64 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "0" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Ausgezahlt" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$640 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$0" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote zu liefern" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "TheBoss250250 " })], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Klicke, um " })] }
-container=1 slot=7 kind=RabbitFoot count=1
-  CustomName: CustomName { name: Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Order von Adriswitch" }) }
-  Lore: Lore { lines: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$40" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Preis pro Stück: " }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Geliefert" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "100 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "75" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Ausgezahlt" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$4.000 " })], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "/" })], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$3.000" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Hasenpfote zu liefern" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Adriswitch " })], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Klicke, um " })] }
-container=1 slot=52 kind=Paper count=1
-  CustomName: CustomName { name: Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Deine Orders" }) }
-  ItemName: ItemName { name: Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: None, underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "orange_chest_icon" }) }
-  Lore: Lore { lines: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 5636095, name: Some("aqua") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "> Alle Orders" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Offene Orders" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Abgeschlossene Orders" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Geleerte Orders" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 11184810, name: Some("gray") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Stornierte Orders" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$0" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Insgesamt ausgegeben: " }), Text(TextComponent { base: BaseComponent { siblings: [Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 5635925, name: Some("green") }), shadow_color: None, bold: None, italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "$0" })], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Insgesamt verdient: " }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: None, shadow_color: None, bold: None, italic: Some(false), underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "" }), Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777045, name: Some("yellow") }), shadow_color: None, bold: Some(false), italic: Some(false), underlined: Some(false), strikethrough: Some(false), obfuscated: Some(false), click_event: None, hover_event: None, insertion: None, font: None } }, text: "Klicken, um zu wechseln" })] }
-^@^C
-╭─ ~/Documents/mc  v1.102.0-nightly 1m15s ✗ 130 
-╰─❯ 
+ContainerSetSlot 1 slot 1 updated: Present(
+    ItemStackData {
+        kind: RabbitFoot,
+        count: 1,
+        component_patch: {
+            CustomName,
+            CustomData,
+            Lore,
+        },
+    },
+)
+ContainerSetSlot 1 slot 2 updated: Present(
+    ItemStackData {
+        kind: RabbitFoot,
+        count: 1,
+        component_patch: {
+            CustomName,
+            CustomData,
+            Lore,
+        },
+    },
+)
+ContainerSetSlot 1 slot 3 updated: Present(
+    ItemStackData {
+        kind: RabbitFoot,
+        count: 1,
+        component_patch: {
+            CustomName,
+            CustomData,
+            Lore,
+        },
+    },
+)
+ContainerSetSlot 1 slot 4 updated: Present(
+    ItemStackData {
+        kind: RabbitFoot,
+        count: 1,
+        component_patch: {
+            CustomName,
+            CustomData,
+            Lore,
+        },
+    },
+)
+ContainerSetSlot 1 slot 5 updated: Present(
+    ItemStackData {
+        kind: RabbitFoot,
+        count: 1,
+        component_patch: {
+            CustomName,
+            CustomData,
+            Lore,
+        },
+    },
+)
+ContainerSetSlot 1 slot 6 updated: Present(
+    ItemStackData {
+        kind: RabbitFoot,
+        count: 1,
+        component_patch: {
+            CustomName,
+            CustomData,
+            Lore,
+        },
+    },
+)
+ContainerSetSlot 1 slot 7 updated: Present(
+    ItemStackData {
+        kind: RabbitFoot,
+        count: 1,
+        component_patch: {
+            CustomName,
+            CustomData,
+            Lore,
+        },
+    },
+)
+ContainerSetSlot 1 slot 52 updated: Present(
+    ItemStackData {
+        kind: Paper,
+        count: 1,
+        component_patch: {
+            ItemModel,
+            CustomModelData,
+            ItemName,
+            CustomData,
+            Lore,
+            CustomName,
+        },
+    },
+)
+container=1 slot=0 kind=RabbitFoot count=1 name="Order von froggy199"
+container=1 slot=1 kind=RabbitFoot count=1 name="Order von Danielo8"
+container=1 slot=2 kind=RabbitFoot count=1 name="Order von LukasIgel123"
+container=1 slot=3 kind=RabbitFoot count=1 name="Order von .Increasedbee176"
+container=1 slot=4 kind=RabbitFoot count=1 name="Order von PeppoX2"
+container=1 slot=5 kind=RabbitFoot count=1 name="Order von Powerhius"
+container=1 slot=6 kind=RabbitFoot count=1 name="Order von TheBoss250250"
+container=1 slot=7 kind=RabbitFoot count=1 name="Order von Adriswitch"
+container=1 slot=52 kind=Paper count=1 name="Deine Orders"
+opened OpenScreen: id=2, title=Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: None, underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "\u{f80e}ꐹ" })
+ContainerSetContent 2 content (90 slots): [
+    Present(
+        ItemStackData {
+            kind: OakLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedOakLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedOakWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakPlanks,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakStairs,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakSlab,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakFence,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakFenceGate,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakDoor,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakTrapdoor,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakPressurePlate,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakButton,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedSpruceLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedSpruceWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SprucePlanks,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceStairs,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceSlab,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceFence,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceFenceGate,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceDoor,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceTrapdoor,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SprucePressurePlate,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceButton,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedBirchLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedBirchWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchPlanks,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchStairs,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchSlab,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchFence,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchFenceGate,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchDoor,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Empty,
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Empty,
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Present(
+        ItemStackData {
+            kind: WheatSeeds,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Rabbit,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: RabbitHide,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Dandelion,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Apple,
+            count: 14,
+            component_patch: {
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Cornflower,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: String,
+            count: 4,
+            component_patch: {},
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Present(
+        ItemStackData {
+            kind: StoneSword,
+            count: 1,
+            component_patch: {
+                Damage,
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StonePickaxe,
+            count: 1,
+            component_patch: {
+                CustomData,
+            },
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+]
+ContainerSetSlot 0 slot 45 updated: Empty
+ContainerSetContent 2 content (90 slots): [
+    Present(
+        ItemStackData {
+            kind: OakLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedOakLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedOakWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakPlanks,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakStairs,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakSlab,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakFence,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakFenceGate,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakDoor,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakTrapdoor,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakPressurePlate,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: OakButton,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedSpruceLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedSpruceWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SprucePlanks,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceStairs,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceSlab,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceFence,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceFenceGate,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceDoor,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceTrapdoor,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SprucePressurePlate,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: SpruceButton,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedBirchLog,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StrippedBirchWood,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchPlanks,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchStairs,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchSlab,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchFence,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchFenceGate,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: BirchDoor,
+            count: 1,
+            component_patch: {
+                CustomData,
+                Lore,
+            },
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Empty,
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Empty,
+    Present(
+        ItemStackData {
+            kind: Paper,
+            count: 1,
+            component_patch: {
+                ItemModel,
+                CustomModelData,
+                ItemName,
+                CustomData,
+                CustomName,
+            },
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Present(
+        ItemStackData {
+            kind: WheatSeeds,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Rabbit,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: RabbitHide,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Dandelion,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Apple,
+            count: 14,
+            component_patch: {
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: Cornflower,
+            count: 1,
+            component_patch: {},
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: String,
+            count: 4,
+            component_patch: {},
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Present(
+        ItemStackData {
+            kind: StoneSword,
+            count: 1,
+            component_patch: {
+                Damage,
+                CustomData,
+            },
+        },
+    ),
+    Present(
+        ItemStackData {
+            kind: StonePickaxe,
+            count: 1,
+            component_patch: {
+                CustomData,
+            },
+        },
+    ),
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+    Empty,
+]
+ContainerSetSlot 0 slot 45 updated: Empty
+received OpenScreen: id=2, title=Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: None, underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "\u{f80e}ꐹ" })
+received ContainerSetContent for container 2 (90 slots)
+container=2 slot=0 kind=OakLog count=1 name="OakLog"
+container=2 slot=1 kind=OakWood count=1 name="OakWood"
+container=2 slot=2 kind=StrippedOakLog count=1 name="StrippedOakLog"
+container=2 slot=3 kind=StrippedOakWood count=1 name="StrippedOakWood"
+container=2 slot=4 kind=OakPlanks count=1 name="OakPlanks"
+container=2 slot=5 kind=OakStairs count=1 name="OakStairs"
+container=2 slot=6 kind=OakSlab count=1 name="OakSlab"
+container=2 slot=7 kind=OakFence count=1 name="OakFence"
+container=2 slot=8 kind=OakFenceGate count=1 name="OakFenceGate"
+container=2 slot=9 kind=OakDoor count=1 name="OakDoor"
+container=2 slot=10 kind=OakTrapdoor count=1 name="OakTrapdoor"
+container=2 slot=11 kind=OakPressurePlate count=1 name="OakPressurePlate"
+container=2 slot=12 kind=OakButton count=1 name="OakButton"
+container=2 slot=13 kind=SpruceLog count=1 name="SpruceLog"
+container=2 slot=14 kind=SpruceWood count=1 name="SpruceWood"
+container=2 slot=15 kind=StrippedSpruceLog count=1 name="StrippedSpruceLog"
+container=2 slot=16 kind=StrippedSpruceWood count=1 name="StrippedSpruceWood"
+container=2 slot=17 kind=SprucePlanks count=1 name="SprucePlanks"
+container=2 slot=18 kind=SpruceStairs count=1 name="SpruceStairs"
+container=2 slot=19 kind=SpruceSlab count=1 name="SpruceSlab"
+container=2 slot=20 kind=SpruceFence count=1 name="SpruceFence"
+container=2 slot=21 kind=SpruceFenceGate count=1 name="SpruceFenceGate"
+container=2 slot=22 kind=SpruceDoor count=1 name="SpruceDoor"
+container=2 slot=23 kind=SpruceTrapdoor count=1 name="SpruceTrapdoor"
+container=2 slot=24 kind=SprucePressurePlate count=1 name="SprucePressurePlate"
+container=2 slot=25 kind=SpruceButton count=1 name="SpruceButton"
+container=2 slot=26 kind=BirchLog count=1 name="BirchLog"
+container=2 slot=27 kind=BirchWood count=1 name="BirchWood"
+container=2 slot=28 kind=StrippedBirchLog count=1 name="StrippedBirchLog"
+container=2 slot=29 kind=StrippedBirchWood count=1 name="StrippedBirchWood"
+container=2 slot=30 kind=BirchPlanks count=1 name="BirchPlanks"
+container=2 slot=31 kind=BirchStairs count=1 name="BirchStairs"
+container=2 slot=32 kind=BirchSlab count=1 name="BirchSlab"
+container=2 slot=33 kind=BirchFence count=1 name="BirchFence"
+container=2 slot=34 kind=BirchFenceGate count=1 name="BirchFenceGate"
+container=2 slot=35 kind=BirchDoor count=1 name="BirchDoor"
+container=2 slot=45 kind=Paper count=1 name="Zurück"
+container=2 slot=46 kind=Paper count=1 name="Suche"
+container=2 slot=48 kind=Paper count=1 name="Vorherige Seite"
+container=2 slot=50 kind=Paper count=1 name="Nächste Seite"
+container=2 slot=54 kind=WheatSeeds count=1 name="WheatSeeds"
+container=2 slot=55 kind=Rabbit count=1 name="Rabbit"
+container=2 slot=56 kind=RabbitHide count=1 name="RabbitHide"
+container=2 slot=57 kind=Dandelion count=1 name="Dandelion"
+container=2 slot=58 kind=Apple count=14 name="Apple"
+container=2 slot=59 kind=Cornflower count=1 name="Cornflower"
+container=2 slot=60 kind=String count=4 name="String"
+container=2 slot=81 kind=StoneSword count=1 name="StoneSword"
+container=2 slot=82 kind=StonePickaxe count=1 name="StonePickaxe"
+received ContainerSetContent for container 2 (90 slots)
+container=2 slot=0 kind=OakLog count=1 name="OakLog"
+container=2 slot=1 kind=OakWood count=1 name="OakWood"
+container=2 slot=2 kind=StrippedOakLog count=1 name="StrippedOakLog"
+container=2 slot=3 kind=StrippedOakWood count=1 name="StrippedOakWood"
+container=2 slot=4 kind=OakPlanks count=1 name="OakPlanks"
+container=2 slot=5 kind=OakStairs count=1 name="OakStairs"
+container=2 slot=6 kind=OakSlab count=1 name="OakSlab"
+container=2 slot=7 kind=OakFence count=1 name="OakFence"
+container=2 slot=8 kind=OakFenceGate count=1 name="OakFenceGate"
+container=2 slot=9 kind=OakDoor count=1 name="OakDoor"
+container=2 slot=10 kind=OakTrapdoor count=1 name="OakTrapdoor"
+container=2 slot=11 kind=OakPressurePlate count=1 name="OakPressurePlate"
+container=2 slot=12 kind=OakButton count=1 name="OakButton"
+container=2 slot=13 kind=SpruceLog count=1 name="SpruceLog"
+container=2 slot=14 kind=SpruceWood count=1 name="SpruceWood"
+container=2 slot=15 kind=StrippedSpruceLog count=1 name="StrippedSpruceLog"
+container=2 slot=16 kind=StrippedSpruceWood count=1 name="StrippedSpruceWood"
+container=2 slot=17 kind=SprucePlanks count=1 name="SprucePlanks"
+container=2 slot=18 kind=SpruceStairs count=1 name="SpruceStairs"
+container=2 slot=19 kind=SpruceSlab count=1 name="SpruceSlab"
+container=2 slot=20 kind=SpruceFence count=1 name="SpruceFence"
+container=2 slot=21 kind=SpruceFenceGate count=1 name="SpruceFenceGate"
+container=2 slot=22 kind=SpruceDoor count=1 name="SpruceDoor"
+container=2 slot=23 kind=SpruceTrapdoor count=1 name="SpruceTrapdoor"
+container=2 slot=24 kind=SprucePressurePlate count=1 name="SprucePressurePlate"
+container=2 slot=25 kind=SpruceButton count=1 name="SpruceButton"
+container=2 slot=26 kind=BirchLog count=1 name="BirchLog"
+container=2 slot=27 kind=BirchWood count=1 name="BirchWood"
+container=2 slot=28 kind=StrippedBirchLog count=1 name="StrippedBirchLog"
+container=2 slot=29 kind=StrippedBirchWood count=1 name="StrippedBirchWood"
+container=2 slot=30 kind=BirchPlanks count=1 name="BirchPlanks"
+container=2 slot=31 kind=BirchStairs count=1 name="BirchStairs"
+container=2 slot=32 kind=BirchSlab count=1 name="BirchSlab"
+container=2 slot=33 kind=BirchFence count=1 name="BirchFence"
+container=2 slot=34 kind=BirchFenceGate count=1 name="BirchFenceGate"
+container=2 slot=35 kind=BirchDoor count=1 name="BirchDoor"
+container=2 slot=45 kind=Paper count=1 name="Zurück"
+container=2 slot=46 kind=Paper count=1 name="Suche"
+container=2 slot=48 kind=Paper count=1 name="Vorherige Seite"
+container=2 slot=50 kind=Paper count=1 name="Nächste Seite"
+container=2 slot=54 kind=WheatSeeds count=1 name="WheatSeeds"
+container=2 slot=55 kind=Rabbit count=1 name="Rabbit"
+container=2 slot=56 kind=RabbitHide count=1 name="RabbitHide"
+container=2 slot=57 kind=Dandelion count=1 name="Dandelion"
+container=2 slot=58 kind=Apple count=14 name="Apple"
+container=2 slot=59 kind=Cornflower count=1 name="Cornflower"
+container=2 slot=60 kind=String count=4 name="String"
+container=2 slot=81 kind=StoneSword count=1 name="StoneSword"
+container=2 slot=82 kind=StonePickaxe count=1 name="StonePickaxe"
+

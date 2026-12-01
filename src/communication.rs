@@ -1,13 +1,21 @@
-use crate::communication::OrderStatus::Unfilled;
 use azalea::Client;
 use azalea::{
-    inventory::{ItemStack, ItemStackData},
-    registry::DataComponentKind,
+    container::ContainerHandleRef,
+    inventory::{
+        ItemStack,
+        components::{CustomName, ItemName},
+    },
+    protocol::packets::game::ClientboundGamePacket,
 };
-use azalea::{prelude::*, protocol::packets::game::ClientboundGamePacket};
 use std::sync::Arc;
 use tokio::sync::Mutex;
 use tokio::sync::mpsc::Receiver;
+
+/// Chat command that opens the order creation GUI.
+const ORDER_COMMAND: &str = "/order foo";
+/// Label of the button that opens the actual order form.
+const CREATE_ORDER_LABEL: &str = "order erstellen";
+
 #[derive(Clone)]
 pub struct Order {
     item: &'static str,
@@ -17,8 +25,8 @@ pub struct Order {
     /// none if the price has not been resolved yet
     auction_price_per_item: Option<u64>,
     pub status: OrderStatus,
-    pub receiver: Arc<Mutex<Receiver<ClientboundGamePacket>>>, // HACK! using arc! receiver is not clone but my struct needs to be clone ahh
-                                                               //
+    // HACK! using Arc because Receiver is not Clone but this struct needs to be Clone
+    pub receiver: Arc<Mutex<Receiver<ClientboundGamePacket>>>,
 }
 
 #[derive(Clone)]
@@ -47,7 +55,7 @@ impl Order {
         Self {
             item,
             amount,
-            status: Unfilled,
+            status: OrderStatus::Unfilled,
             order_price_per_item: None,
             auction_price_per_item: None,
             receiver: Arc::new(Mutex::new(receiver)),
@@ -62,40 +70,11 @@ impl Order {
     }
 
     pub async fn resolve_order_price(&mut self, bot_handle: &Client) {
-        {
-            let mut rx = self.receiver.lock().await;
-            while rx.try_recv().is_ok() {}
-        }
+        self.discard_pending_packets().await;
+        bot_handle.chat(ORDER_COMMAND);
 
-        fn log_item(container_id: i32, slot: usize, item_stack: &ItemStack) {
-            if let ItemStack::Present(ItemStackData {
-                kind,
-                count,
-                component_patch,
-            }) = item_stack
-            {
-                println!("container={container_id} slot={slot} kind={kind:?} count={count}");
-
-                if let Some(custom_name) = component_patch.get_kind(DataComponentKind::CustomName) {
-                    println!("  CustomName: {custom_name:?}");
-                }
-                if let Some(item_name) = component_patch.get_kind(DataComponentKind::ItemName) {
-                    println!("  ItemName: {item_name:?}");
-                }
-                if let Some(lore) = component_patch.get_kind(DataComponentKind::Lore) {
-                    println!("  Lore: {lore:?}");
-                }
-            }
-        }
-
-        bot_handle.chat("/order foo");
-
-        loop {
-            let packet = {
-                let mut rx = self.receiver.lock().await;
-                rx.recv().await.unwrap()
-            };
-
+        let mut clicked_create_order = false;
+        while let Some(packet) = self.next_packet().await {
             match packet {
                 ClientboundGamePacket::OpenScreen(p) => {
                     println!(
@@ -104,21 +83,84 @@ impl Order {
                     );
                 }
                 ClientboundGamePacket::ContainerSetSlot(p) => {
-                    log_item(p.container_id, p.slot as usize, &p.item_stack);
+                    let slot = usize::from(p.slot);
+                    log_item(p.container_id, slot, &p.item_stack);
+
+                    if !clicked_create_order
+                        && p.container_id != 0
+                        && is_create_order_button(&p.item_stack)
+                    {
+                        click_create_order_button(bot_handle, p.container_id, slot);
+                        clicked_create_order = true;
+                    }
                 }
                 ClientboundGamePacket::ContainerSetContent(p) => {
-                    println!(
-                        "received ContainerSetContent for container {} ({} slots)",
-                        p.container_id,
-                        p.items.len()
-                    );
-                    for (slot, item) in p.items.iter().enumerate() {
-                        log_item(p.container_id, slot, item);
+                    log_container_contents(p.container_id, &p.items);
+
+                    if !clicked_create_order
+                        && let Some(slot) = find_create_order_slot(&p.items)
+                    {
+                        click_create_order_button(bot_handle, p.container_id, slot);
+                        clicked_create_order = true;
                     }
                 }
                 _ => {}
             }
         }
     }
+
+    async fn discard_pending_packets(&self) {
+        let mut rx = self.receiver.lock().await;
+        while rx.try_recv().is_ok() {}
+    }
+
+    async fn next_packet(&self) -> Option<ClientboundGamePacket> {
+        self.receiver.lock().await.recv().await
+    }
 }
-//Why resolve_order_price exits early: In your loop, OpenScreen, ContainerSetSlot, and ContainerSetContent all break; immediately on the first matching packet. A server opening a custom GUI often sends OpenScreen, then multiple ContainerSetSlot packets (one per slot), or ContainerSetContent. Breaking on the first ContainerSetSlot stops listening before later slots (or the full inventory) arrive.
+
+fn plain_name(item_stack: &ItemStack) -> Option<String> {
+    let data = item_stack.as_present()?;
+    data.component_patch
+        .get::<CustomName>()
+        .map(|custom_name| custom_name.name.to_string())
+        .or_else(|| {
+            data.component_patch
+                .get::<ItemName>()
+                .map(|item_name| item_name.name.to_string())
+        })
+}
+
+fn is_create_order_button(item_stack: &ItemStack) -> bool {
+    plain_name(item_stack).is_some_and(|name| name.to_lowercase().contains(CREATE_ORDER_LABEL))
+}
+
+fn find_create_order_slot(items: &[ItemStack]) -> Option<usize> {
+    items.iter().position(is_create_order_button)
+}
+
+fn log_item(container_id: i32, slot: usize, item_stack: &ItemStack) {
+    if let Some(data) = item_stack.as_present() {
+        let name = plain_name(item_stack).unwrap_or_else(|| format!("{:?}", data.kind));
+        println!(
+            "container={container_id} slot={slot} kind={:?} count={} name={name:?}",
+            data.kind, data.count
+        );
+    }
+}
+
+fn log_container_contents(container_id: i32, items: &[ItemStack]) {
+    println!(
+        "received ContainerSetContent for container {} ({} slots)",
+        container_id,
+        items.len()
+    );
+    for (slot, item) in items.iter().enumerate() {
+        log_item(container_id, slot, item);
+    }
+}
+
+fn click_create_order_button(bot_handle: &Client, container_id: i32, slot: usize) {
+    println!(">>> clicking \"Order erstellen\" at slot {slot}");
+    ContainerHandleRef::new(container_id, bot_handle.clone()).left_click(slot);
+}

@@ -3,12 +3,11 @@ mod communication;
 use azalea::{prelude::*, protocol::packets::game::ClientboundGamePacket};
 use communication::*;
 use tokio::sync::Mutex;
-use tokio::sync::mpsc::{self, Receiver, Sender};
-
+use tokio::sync::mpsc::{self, Sender};
 #[tokio::main]
 async fn main() -> AppExit {
     let account = Account::microsoft("beispielacc1@gmx.de").await.unwrap();
-    let (tx, mut rx) = mpsc::channel::<ClientboundGamePacket>(100);
+    let (tx, rx) = mpsc::channel::<ClientboundGamePacket>(100);
     let order: Order = Order::new("packed ice", 32, rx);
 
     let initial_state = State {
