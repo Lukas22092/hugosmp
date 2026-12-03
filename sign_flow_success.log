@@ -1,0 +1,843 @@
+[2m2026-12-03T12:21:47.114346Z[0m [32m INFO[0m [2mmc[0m[2m:[0m Logged in with Account  Crxtical_
+[2m2026-12-03T12:21:47.131239Z[0m [31mERROR[0m [2mbevy_log[0m[2m:[0m Could not set global logger and tracing subscriber as they are already set. Consider disabling LogPlugin.
+[2m2026-12-03T12:21:50.121289Z[0m [33m WARN[0m [2mazalea_client::client[0m[2m:[0m GameTick is more than 10 ticks behind, skipping ticks so we don't have to burst too much
+[2m2026-12-03T12:21:50.121971Z[0m [33m WARN[0m [2mazalea::swarm[0m[2m:[0m The client's Event channel has more than 1,000 items! If you don't need it, consider disabling the `packet-event` feature for `azalea`.
+[2m2026-12-03T12:21:50.123161Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+[2m2026-12-03T12:21:50.123180Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+[2m2026-12-03T12:21:50.123733Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m container content id 0 slots 46
+[2m2026-12-03T12:21:50.123850Z[0m [32m INFO[0m [2mmc[0m[2m:[0m server closed container id 0
+[2m2026-12-03T12:21:50.124216Z[0m [32m INFO[0m [2mmc[0m[2m:[0m spawned
+[2m2026-12-03T12:21:50.124245Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Infernocrafter2 sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:50.125598Z[0m [32m INFO[0m [2mmc[0m[2m:[0m server closed container id 0
+[2m2026-12-03T12:21:50.279219Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM vyirx sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:50.652423Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+MrP2nis sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:51.598165Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Toerken_esser sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:52.125835Z[0m [32m INFO[0m [1mget_order_handle[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.126072Z[0m [32m INFO[0m [1mget_order_handle[0m[2m:[0m [2mmc::orders[0m[2m:[0m Sent Chat Message: /order packed ice
+[2m2026-12-03T12:21:52.126100Z[0m [32m INFO[0m [1mget_order_handle[0m[2m:[0m [2mmc::orders[0m[2m:[0m waiting for container: elapsed=0 inv_id=0
+[2m2026-12-03T12:21:52.126119Z[0m [32m INFO[0m [1mget_order_handle[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.158915Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM vyirx sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:52.190892Z[0m [32m INFO[0m [1mget_order_handle[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.190926Z[0m [32m INFO[0m [1mget_order_handle[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.247050Z[0m [32m INFO[0m [2mmc[0m[2m:[0m server opened menu id 1 title Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: None, underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "\u{f80e}ꐸ" })
+[2m2026-12-03T12:21:52.247106Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m container content id 1 slots 90
+[2m2026-12-03T12:21:52.247133Z[0m [32m INFO[0m [1mget_order_handle[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.247152Z[0m [32m INFO[0m [1mget_order_handle[0m[2m:[0m [2mmc::orders[0m[2m:[0m Successfully opened GUI (id: 1)
+[2m2026-12-03T12:21:52.247166Z[0m [32m INFO[0m [1mget_order_handle[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.247177Z[0m [32m INFO[0m [1mget_order_handle[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.247189Z[0m [32m INFO[0m [1mget_order_handle[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.247360Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 0: Empty
+[2m2026-12-03T12:21:52.247384Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 1: Empty
+[2m2026-12-03T12:21:52.247391Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 2: Empty
+[2m2026-12-03T12:21:52.247398Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 3: Empty
+[2m2026-12-03T12:21:52.247404Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 4: Empty
+[2m2026-12-03T12:21:52.247410Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 5: Empty
+[2m2026-12-03T12:21:52.247416Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 6: Empty
+[2m2026-12-03T12:21:52.247422Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 7: Empty
+[2m2026-12-03T12:21:52.247427Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 8: Empty
+[2m2026-12-03T12:21:52.247433Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 9: Empty
+[2m2026-12-03T12:21:52.247439Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 10: Empty
+[2m2026-12-03T12:21:52.247445Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 11: Empty
+[2m2026-12-03T12:21:52.247450Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 12: Empty
+[2m2026-12-03T12:21:52.247456Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 13: Empty
+[2m2026-12-03T12:21:52.247462Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 14: Empty
+[2m2026-12-03T12:21:52.247467Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 15: Empty
+[2m2026-12-03T12:21:52.247473Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 16: Empty
+[2m2026-12-03T12:21:52.247479Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 17: Empty
+[2m2026-12-03T12:21:52.247485Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 18: Empty
+[2m2026-12-03T12:21:52.247490Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 19: Empty
+[2m2026-12-03T12:21:52.247496Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 20: Empty
+[2m2026-12-03T12:21:52.247502Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 21: Empty
+[2m2026-12-03T12:21:52.247507Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 22: Empty
+[2m2026-12-03T12:21:52.247513Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 23: Empty
+[2m2026-12-03T12:21:52.247518Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 24: Empty
+[2m2026-12-03T12:21:52.247524Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 25: Empty
+[2m2026-12-03T12:21:52.247530Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 26: Empty
+[2m2026-12-03T12:21:52.247535Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 27: Empty
+[2m2026-12-03T12:21:52.247541Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 28: Empty
+[2m2026-12-03T12:21:52.247546Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 29: Empty
+[2m2026-12-03T12:21:52.247552Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 30: Empty
+[2m2026-12-03T12:21:52.247558Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 31: Empty
+[2m2026-12-03T12:21:52.247563Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 32: Empty
+[2m2026-12-03T12:21:52.247569Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 33: Empty
+[2m2026-12-03T12:21:52.247574Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 34: Empty
+[2m2026-12-03T12:21:52.247580Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 35: Empty
+[2m2026-12-03T12:21:52.247585Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 36: Empty
+[2m2026-12-03T12:21:52.247591Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 37: Empty
+[2m2026-12-03T12:21:52.247597Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 38: Empty
+[2m2026-12-03T12:21:52.247602Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 39: Empty
+[2m2026-12-03T12:21:52.247608Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 40: Empty
+[2m2026-12-03T12:21:52.247613Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 41: Empty
+[2m2026-12-03T12:21:52.247619Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 42: Empty
+[2m2026-12-03T12:21:52.247624Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 43: Empty
+[2m2026-12-03T12:21:52.247635Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 44: Empty
+[2m2026-12-03T12:21:52.247640Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 45: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.247681Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.247693Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 46: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel, Lore} })
+[2m2026-12-03T12:21:52.247704Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.247715Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 47: Empty
+[2m2026-12-03T12:21:52.247721Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 48: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.247730Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.247741Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 49: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel, Lore} })
+[2m2026-12-03T12:21:52.247750Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.247761Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 50: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.247770Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.247780Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 51: Empty
+[2m2026-12-03T12:21:52.247786Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 52: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel, Lore} })
+[2m2026-12-03T12:21:52.247795Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.247806Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 53: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.247815Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.247840Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.248335Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.314546Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.314831Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.347307Z[0m [32m INFO[0m [2mmc[0m[2m:[0m server opened menu id 2 title Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: None, underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "\u{f80e}ꐹ" })
+[2m2026-12-03T12:21:52.347336Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m container content id 2 slots 90
+[2m2026-12-03T12:21:52.347346Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m container content id 2 slots 90
+[2m2026-12-03T12:21:52.347357Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.347470Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.347484Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.347493Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.347524Z[0m [32m INFO[0m [2mmc[0m[2m:[0m new menu id: 2 title: Some(Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: None, underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "\u{f80e}ꐹ" }))
+[2m2026-12-03T12:21:52.347721Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 0: Present(ItemStackData { kind: OakLog, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347749Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: OakLog,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347758Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 1: Present(ItemStackData { kind: OakWood, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347767Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: OakWood,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347775Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 2: Present(ItemStackData { kind: StrippedOakLog, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347782Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: StrippedOakLog,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347790Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 3: Present(ItemStackData { kind: StrippedOakWood, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347798Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: StrippedOakWood,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347806Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 4: Present(ItemStackData { kind: OakPlanks, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347813Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: OakPlanks,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347821Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 5: Present(ItemStackData { kind: OakStairs, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347828Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: OakStairs,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347835Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 6: Present(ItemStackData { kind: OakSlab, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347852Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: OakSlab,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347860Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 7: Present(ItemStackData { kind: OakFence, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347867Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: OakFence,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347875Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 8: Present(ItemStackData { kind: OakFenceGate, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347882Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: OakFenceGate,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347890Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 9: Present(ItemStackData { kind: OakDoor, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347897Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: OakDoor,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347904Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 10: Present(ItemStackData { kind: OakTrapdoor, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347911Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: OakTrapdoor,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347919Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 11: Present(ItemStackData { kind: OakPressurePlate, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347926Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: OakPressurePlate,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347934Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 12: Present(ItemStackData { kind: OakButton, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347942Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: OakButton,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347949Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 13: Present(ItemStackData { kind: SpruceLog, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347956Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: SpruceLog,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347963Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 14: Present(ItemStackData { kind: SpruceWood, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347970Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: SpruceWood,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347978Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 15: Present(ItemStackData { kind: StrippedSpruceLog, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.347985Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: StrippedSpruceLog,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.347993Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 16: Present(ItemStackData { kind: StrippedSpruceWood, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348000Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: StrippedSpruceWood,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348007Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 17: Present(ItemStackData { kind: SprucePlanks, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348017Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: SprucePlanks,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348025Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 18: Present(ItemStackData { kind: SpruceStairs, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348032Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: SpruceStairs,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348039Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 19: Present(ItemStackData { kind: SpruceSlab, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348046Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: SpruceSlab,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348054Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 20: Present(ItemStackData { kind: SpruceFence, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348061Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: SpruceFence,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348068Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 21: Present(ItemStackData { kind: SpruceFenceGate, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348075Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: SpruceFenceGate,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348083Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 22: Present(ItemStackData { kind: SpruceDoor, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348090Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: SpruceDoor,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348097Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 23: Present(ItemStackData { kind: SpruceTrapdoor, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348104Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: SpruceTrapdoor,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348111Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 24: Present(ItemStackData { kind: SprucePressurePlate, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348118Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: SprucePressurePlate,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348126Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 25: Present(ItemStackData { kind: SpruceButton, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348133Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: SpruceButton,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348140Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 26: Present(ItemStackData { kind: BirchLog, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348147Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: BirchLog,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348155Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 27: Present(ItemStackData { kind: BirchWood, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348161Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: BirchWood,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348169Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 28: Present(ItemStackData { kind: StrippedBirchLog, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348179Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: StrippedBirchLog,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348186Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 29: Present(ItemStackData { kind: StrippedBirchWood, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348193Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: StrippedBirchWood,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348201Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 30: Present(ItemStackData { kind: BirchPlanks, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348208Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: BirchPlanks,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348215Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 31: Present(ItemStackData { kind: BirchStairs, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348222Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: BirchStairs,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348229Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 32: Present(ItemStackData { kind: BirchSlab, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348236Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: BirchSlab,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348244Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 33: Present(ItemStackData { kind: BirchFence, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348250Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: BirchFence,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348258Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 34: Present(ItemStackData { kind: BirchFenceGate, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348265Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: BirchFenceGate,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348272Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 35: Present(ItemStackData { kind: BirchDoor, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.348279Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: BirchDoor,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.348286Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 36: Empty
+[2m2026-12-03T12:21:52.348291Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 37: Empty
+[2m2026-12-03T12:21:52.348296Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 38: Empty
+[2m2026-12-03T12:21:52.348301Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 39: Empty
+[2m2026-12-03T12:21:52.348305Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 40: Empty
+[2m2026-12-03T12:21:52.348310Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 41: Empty
+[2m2026-12-03T12:21:52.348315Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 42: Empty
+[2m2026-12-03T12:21:52.348320Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 43: Empty
+[2m2026-12-03T12:21:52.348325Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 44: Empty
+[2m2026-12-03T12:21:52.348329Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 45: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.348337Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.348349Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 46: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.348357Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.348366Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 47: Empty
+[2m2026-12-03T12:21:52.348371Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 48: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.348378Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.348387Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 49: Empty
+[2m2026-12-03T12:21:52.348392Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 50: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.348412Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.348421Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 51: Empty
+[2m2026-12-03T12:21:52.348426Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 52: Empty
+[2m2026-12-03T12:21:52.348431Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 53: Empty
+[2m2026-12-03T12:21:52.348455Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.348936Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.395978Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.396083Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.448790Z[0m [32m INFO[0m [2mmc[0m[2m:[0m server closed container id 2
+[2m2026-12-03T12:21:52.448807Z[0m [32m INFO[0m [2mmc[0m[2m:[0m sign editor opened at BlockPos { x: -19947, y: 80, z: 9796 } (front: true)
+[2m2026-12-03T12:21:52.448820Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m container content id 0 slots 46
+[2m2026-12-03T12:21:52.448836Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.448850Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.503898Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.503920Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.523983Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.524006Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.584043Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.584076Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.653651Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.653685Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.653732Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+MrP2nis sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:52.684366Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.684387Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.701051Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m string lines["packed ice", "^^^^^^^^^^^^^^^", "Item suchen", ""]
+[2m2026-12-03T12:21:52.701136Z[0m [32m INFO[0m [2mmc[0m[2m:[0m submitted sign text: "packed ice"
+[2m2026-12-03T12:21:52.737249Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.737267Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.776572Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.776598Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.811828Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [BLNX] ItzMaxio_: <
+[2m2026-12-03T12:21:52.811850Z[0m [32m INFO[0m [2mmc[0m[2m:[0m server opened menu id 3 title Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: None, underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "\u{f80e}ꐹ" })
+[2m2026-12-03T12:21:52.811879Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m container content id 3 slots 90
+[2m2026-12-03T12:21:52.846328Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.846403Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.846414Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m enter
+[2m2026-12-03T12:21:52.846424Z[0m [32m INFO[0m [1mclick_and_wait_for_menu[0m[2m:[0m [2mmc::orders[0m[2m:[0m exit
+[2m2026-12-03T12:21:52.846457Z[0m [32m INFO[0m [2mmc[0m[2m:[0m new menu id: 3 title: Some(Text(TextComponent { base: BaseComponent { siblings: [], style: Style { color: Some(TextColor { value: 16777215, name: Some("white") }), shadow_color: None, bold: None, italic: None, underlined: None, strikethrough: None, obfuscated: None, click_event: None, hover_event: None, insertion: None, font: None } }, text: "\u{f80e}ꐹ" }))
+[2m2026-12-03T12:21:52.846542Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 0: Present(ItemStackData { kind: PackedIce, count: 1, component_patch: {CustomData, Lore} })
+[2m2026-12-03T12:21:52.846555Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: PackedIce,
+    count: 1,
+    component_patch: {
+        CustomData,
+        Lore,
+    },
+}
+[2m2026-12-03T12:21:52.846566Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 1: Empty
+[2m2026-12-03T12:21:52.846573Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 2: Empty
+[2m2026-12-03T12:21:52.846579Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 3: Empty
+[2m2026-12-03T12:21:52.846586Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 4: Empty
+[2m2026-12-03T12:21:52.846592Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 5: Empty
+[2m2026-12-03T12:21:52.846599Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 6: Empty
+[2m2026-12-03T12:21:52.846605Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 7: Empty
+[2m2026-12-03T12:21:52.846611Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 8: Empty
+[2m2026-12-03T12:21:52.846617Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 9: Empty
+[2m2026-12-03T12:21:52.846630Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 10: Empty
+[2m2026-12-03T12:21:52.846636Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 11: Empty
+[2m2026-12-03T12:21:52.846642Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 12: Empty
+[2m2026-12-03T12:21:52.846648Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 13: Empty
+[2m2026-12-03T12:21:52.846654Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 14: Empty
+[2m2026-12-03T12:21:52.846661Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 15: Empty
+[2m2026-12-03T12:21:52.846667Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 16: Empty
+[2m2026-12-03T12:21:52.846673Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 17: Empty
+[2m2026-12-03T12:21:52.846679Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 18: Empty
+[2m2026-12-03T12:21:52.846685Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 19: Empty
+[2m2026-12-03T12:21:52.846691Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 20: Empty
+[2m2026-12-03T12:21:52.846697Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 21: Empty
+[2m2026-12-03T12:21:52.846703Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 22: Empty
+[2m2026-12-03T12:21:52.846709Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 23: Empty
+[2m2026-12-03T12:21:52.846715Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 24: Empty
+[2m2026-12-03T12:21:52.846720Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 25: Empty
+[2m2026-12-03T12:21:52.846726Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 26: Empty
+[2m2026-12-03T12:21:52.846732Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 27: Empty
+[2m2026-12-03T12:21:52.846738Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 28: Empty
+[2m2026-12-03T12:21:52.846744Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 29: Empty
+[2m2026-12-03T12:21:52.846750Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 30: Empty
+[2m2026-12-03T12:21:52.846756Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 31: Empty
+[2m2026-12-03T12:21:52.846762Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 32: Empty
+[2m2026-12-03T12:21:52.846768Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 33: Empty
+[2m2026-12-03T12:21:52.846774Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 34: Empty
+[2m2026-12-03T12:21:52.846780Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 35: Empty
+[2m2026-12-03T12:21:52.846786Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 36: Empty
+[2m2026-12-03T12:21:52.846792Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 37: Empty
+[2m2026-12-03T12:21:52.846797Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 38: Empty
+[2m2026-12-03T12:21:52.846803Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 39: Empty
+[2m2026-12-03T12:21:52.846809Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 40: Empty
+[2m2026-12-03T12:21:52.846815Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 41: Empty
+[2m2026-12-03T12:21:52.846821Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 42: Empty
+[2m2026-12-03T12:21:52.846827Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 43: Empty
+[2m2026-12-03T12:21:52.846833Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 44: Empty
+[2m2026-12-03T12:21:52.846839Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 45: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.846849Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.846861Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 46: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.846871Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.846886Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 47: Empty
+[2m2026-12-03T12:21:52.846892Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 48: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.846902Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.846913Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 49: Empty
+[2m2026-12-03T12:21:52.846919Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 50: Present(ItemStackData { kind: Paper, count: 1, component_patch: {CustomModelData, ItemName, CustomName, CustomData, ItemModel} })
+[2m2026-12-03T12:21:52.846929Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m item ItemStackData {
+    kind: Paper,
+    count: 1,
+    component_patch: {
+        CustomModelData,
+        ItemName,
+        CustomName,
+        CustomData,
+        ItemModel,
+    },
+}
+[2m2026-12-03T12:21:52.846940Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 51: Empty
+[2m2026-12-03T12:21:52.846946Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 52: Empty
+[2m2026-12-03T12:21:52.846952Z[0m [34mDEBUG[0m [2mmc[0m[2m:[0m Checking slot 53: Empty
+[2m2026-12-03T12:21:52.846963Z[0m [32m INFO[0m [2mmc[0m[2m:[0m spawned done?
+[2m2026-12-03T12:21:53.196488Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Infernocrafter2 sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:53.196562Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Richkidy sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:53.467433Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [0VTX0] CastNight007: geschenke
+[2m2026-12-03T12:21:54.291509Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM vyirx sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:54.538679Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Toerken_esser sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:55.255538Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Richkidy sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:56.299529Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: LucaMC2013: tpa für pvp
+[2m2026-12-03T12:21:56.299766Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+CasualCondor8178 sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:56.995718Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM vyirx sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:57.895029Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Richkidy sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:21:59.464496Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+X2qa sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:00.156539Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Toerken_esser sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:00.352650Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Richkidy sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:02.061253Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+X2qa sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:02.218626Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM vyirx sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:03.195881Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM Heckay sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:04.063491Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+X2qa sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:05.015966Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM vyirx sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:06.250604Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Toerken_esser sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:06.919331Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM vyirx sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:07.691735Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [NYRO1] PREMIUM HypnoPapadox: Limited 2x2 Asuna Yuuki Weihnachts MapArt zum Verkauf in meiner EC // MSG @HypnoParadox
+[2m2026-12-03T12:22:07.811302Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [Fy] MetallChef12: v
+[2m2026-12-03T12:22:08.140470Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [NHL] sibbe123: tpa für 0/0 cords
+[2m2026-12-03T12:22:08.224282Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [pvx] PREMIUM p1xb3n: live auf twitch ro to media @p1xb3n twitch: @p1xb3n
+[2m2026-12-03T12:22:08.527314Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM Ilian007ra sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:09.077687Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+X2qa sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:09.242656Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+07Goonpatron sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:11.261922Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [FWM9] PREMIUM yvxw: Verkaufe Spider Spawner 12m | FWM Trusted | /tpa @yvxw
+[2m2026-12-03T12:22:11.500857Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM vyirx sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:12.298685Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+07Goonpatron sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:13.147292Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Toerken_esser sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:13.811634Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: PREMIUM Mo_ReXx: sp
+[2m2026-12-03T12:22:14.155876Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Toerken_esser sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:15.162834Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+MaMiSi sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:15.808034Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Kingbuhu1 sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:16.597467Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Gezweifelt sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:17.246219Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+MocroPlayer sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:18.054797Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [PRBG] PREMIUM TROGGEL_: @TROGGEL_ Live auf twitch DAILY ADVENTSKALENDER BOX kommt rein!
+[2m2026-12-03T12:22:18.558503Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [AFARM] PREMIUM XaffenarmeeX: sammel geschenke und schenke auch zurück
+[2m2026-12-03T12:22:18.619295Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM vyirx sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:19.178849Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Toerken_esser sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:19.659663Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+SHARKDOW2V sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:20.411727Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Kingbuhu1 sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:20.712402Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [Valid] Detectantxn936: tpa wenn jemand mit mit leute scamm will
+[2m2026-12-03T12:22:21.116153Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [NoSu] PREMIUM Luxa777: GiG
+[2m2026-12-03T12:22:21.176759Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Toerken_esser sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:21.457877Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: [TTF2] .TahaGHG1303: @here wer will clan ist kostenlos meldet euch nicht per tpa sondern per msg
+[2m2026-12-03T12:22:21.724510Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM vyirx sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:22.684217Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+SHARKDOW2V sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:23.228631Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Toerken_esser sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:24.288545Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+PREMIUM vyirx sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
+[2m2026-12-03T12:22:24.788515Z[0m [32m INFO[0m [2mmc[0m[2m:[0m chat: 
+Gezweifelt sucht einen 1vs1-RTP-Gegner in Normale Welt. [/rtpqueue beitreten] [Broadcasts deaktivieren]
+
