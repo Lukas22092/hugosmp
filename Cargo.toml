@@ -9,4 +9,19 @@ eyre = "0.6"
 parking_lot = "0.12"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 tracing = "0.1"
+tracing-appender = "0.2.5"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+
+# Debuggable development builds.
+#
+# Cargo's macOS default is `split-debuginfo = "unpacked"`, which leaves DWARF
+# in transient `.o` files referenced by N_OSO stabs. Once Cargo/rustc removes
+# or replaces those objects, LLDB can still resolve function names and set
+# breakpoints, but local variables and struct contents become unreadable.
+# "packed" emits `target/debug/mc.dSYM` next to the binary with the complete
+# DWARF for the executable and all linked dependencies.
+[profile.dev]
+opt-level = 0
+debug = 2          # full debug info, including variable names/types
+strip = "none"
+split-debuginfo = "packed"

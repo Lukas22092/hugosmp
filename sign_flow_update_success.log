@@ -1,9 +1,0 @@
-2026-12-03T14:18:54.459894Z  INFO mc: server opened menu id 1 title Text(TextComponent { text: "\u{f80e}ꐸ", base: BaseComponent { style: Style { color: TextColor { value: 16777215, name: Some("white") } } } })
-2026-12-03T14:18:54.670981Z  INFO mc: server opened menu id 2 title Text(TextComponent { text: "\u{f80e}ꐹ", base: BaseComponent { style: Style { color: TextColor { value: 16777215, name: Some("white") } } } })
-2026-12-03T14:18:54.814761Z  INFO mc: server closed container id 2
-2026-12-03T14:18:54.814786Z  INFO mc: sign editor opened at BlockPos { x: -19947, y: 80, z: 9796 } (slot: Front)
-2026-12-03T14:18:55.066589Z DEBUG mc: string lines["packed ice", "^^^^^^^^^^^^^^^", "Item suchen", ""]
-2026-12-03T14:18:55.066609Z  INFO mc: submitted sign text: "packed ice"
-2026-12-03T14:18:55.199120Z  INFO mc: server opened menu id 3 title Text(TextComponent { text: "\u{f80e}ꐹ", base: BaseComponent { style: Style { color: TextColor { value: 16777215, name: Some("white") } } } })
-2026-12-03T14:18:55.219062Z  INFO mc: new menu id: 3 title: Some(Text(TextComponent { text: "\u{f80e}ꐹ", base: BaseComponent { style: Style { color: TextColor { value: 16777215, name: Some("white") } } } }))
-2026-12-03T14:18:55.219125Z DEBUG mc: Checking slot 0: Present(ItemStackData { kind: PackedIce, count: 1, component_patch: DataComponentPatch({CustomData: Some(CustomData(CustomData(NbtCompound { values: [(m"PublicBukkitValues", Compound(NbtCompound { values: [(m"minecraft:secured", String(m"order"))] }))] }))), Lore: Some(Lore(Lore { lines: [Text(TextComponent { text: "", base: BaseComponent { style: Style { italic: false } } }), Text(TextComponent { text: "Klicken, um auszuwählen", base: BaseComponent { style: Style { color: TextColor { value: 16777045, name: Some("yellow") }, bold: false, italic: false, underlined: false, strikethrough: false, obfuscated: false } } })] }))}) })
