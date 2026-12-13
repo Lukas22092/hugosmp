@@ -1,0 +1,23 @@
+name: FakeMenu
+version: 1.2.0
+main: dev.lukas.fakemenu.FakeMenuPlugin
+api-version: '26.3'
+description: Minimal fake chest/anvil/sign GUIs for Azalea testing
+author: local
+commands:
+  fakemenu:
+    description: Open the 9x3 fake menu
+    usage: /fakemenu [player|@a|*]
+    permission: fakemenu.open
+  fakeanvil:
+    description: Open the fake anvil GUI
+    usage: /fakeanvil [player|@a|*]
+    permission: fakemenu.open
+  opensign:
+    description: Open the sign editor for the sign you are looking at
+    usage: /opensign [player|@a|*]
+    permission: fakemenu.open
+permissions:
+  fakemenu.open:
+    description: Allows opening the test GUIs
+    default: true

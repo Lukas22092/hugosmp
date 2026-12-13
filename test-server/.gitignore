@@ -1,0 +1,34 @@
+# Downloaded server / generated runtime state
+paper-26.3-273.jar
+paper-26.3-273.jar.part
+world/
+world_nether/
+world_the_end/
+logs/
+.paper/
+cache/
+libraries/
+versions/
+config/
+crash-reports/
+plugins/*
+!plugins/FakeMenu.jar
+server.pid
+eula.txt
+screenlog.*
+
+# Generated Paper config files
+bukkit.yml
+spigot.yml
+commands.yml
+banned-ips.json
+banned-players.json
+ops.json
+usercache.json
+whitelist.json
+
+# Plugin build output
+plugin/target/
+
+# Packet logger build output
+packet-logger/target/

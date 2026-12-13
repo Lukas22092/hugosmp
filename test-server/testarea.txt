@@ -1,0 +1,23 @@
+# Test area at spawn
+# Join the server, stand at spawn, then run these as an operator.
+# They also work when pasted one-by-one into the server console
+# (@p then resolves to the nearest player).
+
+# 9x9 stone platform at the player's feet, with the area above cleared.
+execute at @p run fill ~-4 ~-1 ~-4 ~4 ~-1 ~4 minecraft:smooth_stone
+execute at @p run fill ~-4 ~ ~-4 ~4 ~4 ~4 minecraft:air
+
+# Chest with a few items (slots 0-4).
+execute at @p run setblock ~1 ~ ~ minecraft:chest
+execute at @p run item replace block ~1 ~ ~ container.0 with minecraft:diamond 16
+execute at @p run item replace block ~1 ~ ~ container.1 with minecraft:bread 8
+execute at @p run item replace block ~1 ~ ~ container.2 with minecraft:iron_sword 1
+execute at @p run item replace block ~1 ~ ~ container.3 with minecraft:ender_pearl 3
+execute at @p run item replace block ~1 ~ ~ container.4 with minecraft:oak_planks 32
+
+# Anvil.
+execute at @p run setblock ~-1 ~ ~ minecraft:anvil
+
+# Standing sign (text is stored as SNBT text components in 26.3).
+execute at @p run setblock ~2 ~ ~ minecraft:oak_sign
+execute at @p run data merge block ~2 ~ ~ {front_text:{messages:["Azalea test area","Chest is +X","Fake menu: /fakemenu",""]}}

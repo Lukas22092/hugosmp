@@ -1,0 +1,2 @@
+2026-12-13T13:51:55.806145Z  INFO mc: Logged in with Account Crxtical_
+2026-12-13T13:51:55.810117Z ERROR bevy_log: Could not set global logger and tracing subscriber as they are already set. Consider disabling LogPlugin.
