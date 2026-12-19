@@ -17,15 +17,11 @@ use crate::actions::Action::{self, SendChatMessage, SetUpBuyOrder};
 use crate::orders::Utilities;
 //This crate contains everything that counts as an action. Something like send a chat message
 
-
-
-
-
-
-
 pub fn handle_packet(packet: &ClientboundContainerSetContent) {
     for (idx, item) in packet.items.iter().enumerate() {
-        let ItemStack::Present(data) = item else { continue };
+        let ItemStack::Present(data) = item else {
+            continue;
+        };
 
         let name = data
             .component_patch
@@ -58,8 +54,3 @@ pub fn handle_packet(packet: &ClientboundContainerSetContent) {
         }
     }
 }
-
-
-
-
-

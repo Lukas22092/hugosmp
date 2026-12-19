@@ -16,14 +16,10 @@ use tracing_subscriber::{
     util::SubscriberInitExt,
 };
 
-
 use crate::actions::Action;
 use crate::gui::*;
 use crate::handler::handle_packet;
 use tokio::time::Duration;
-
-
-
 
 mod actions;
 mod gui;
@@ -48,9 +44,9 @@ impl GameState {
 #[derive(Clone, Component, Default)]
 pub struct State {
     pub game_state: Arc<GameState>,
-    pub tasks : VecDeque<Action>, 
+    pub tasks: VecDeque<Action>,
+    pub phase: u16,
 }
-
 
 use std::fs::{self, OpenOptions};
 fn make_filter() -> EnvFilter {
@@ -92,19 +88,17 @@ async fn main() -> AppExit {
     let account = Account::microsoft("beispielacc1@gmx.de").await.unwrap();
     info!("Logged in with Account {}", account.username());
 
+    let mut phase = 1;
+
     let mut initial_state = State {
-        tasks : VecDeque::new(),
+        tasks: VecDeque::new(),
         game_state: Arc::new(GameState::new()),
+        phase,
     };
 
-    initial_state.tasks.push_back(Action::SetUpBuyOrder("packed ice".to_string()));
-
-
-
-
-
-
-
+    initial_state
+        .tasks
+        .push_back(Action::SetUpBuyOrder("packed ice".to_string()));
 
     ClientBuilder::new()
         .set_handler(handle)
@@ -114,7 +108,7 @@ async fn main() -> AppExit {
 }
 
 #[allow(clippy::single_match)]
-async fn handle(bot: Client, event: Event, state: State) -> eyre::Result<()> {
+async fn handle(bot: Client, event: Event, mut state: State) -> eyre::Result<()> {
     match event {
         Event::Spawn => {
             info!("Successfully spawned");
@@ -126,6 +120,51 @@ async fn handle(bot: Client, event: Event, state: State) -> eyre::Result<()> {
         Event::Packet(packet) => match packet.as_ref() {
             ClientboundGamePacket::OpenSignEditor(sign) => {
                 info!("got sign editor at {:?}", sign.pos);
+
+                match state.phase {
+                    1 => {
+                        bot.write_packet(ServerboundSignUpdate {
+                            pos: sign.pos,
+                            lines: [
+                                "packed ice".to_string(),
+                                String::new(),
+                                String::new(),
+                                String::new(),
+                            ],
+                            slot: sign.slot,
+                        });
+                        state.phase += 1;
+                    }
+                    2 => {
+                        bot.write_packet(ServerboundSignUpdate {
+                            pos: sign.pos,
+                            lines: [
+                                "10".to_string(),
+                                String::new(),
+                                String::new(),
+                                String::new(),
+                            ],
+                            slot: sign.slot,
+                        });
+                        state.phase += 1;
+                    }
+                    3 => {
+                        bot.write_packet(ServerboundSignUpdate {
+                            pos: sign.pos,
+                            lines: [
+                                "10".to_string(),
+                                String::new(),
+                                String::new(),
+                                String::new(),
+                            ],
+                            slot: sign.slot,
+                        });
+                        state.phase += 1;
+                    }
+
+                    _ => info!("dk"),
+                }
+
                 bot.write_packet(ServerboundSignUpdate {
                     pos: sign.pos,
                     lines: [
@@ -138,35 +177,47 @@ async fn handle(bot: Client, event: Event, state: State) -> eyre::Result<()> {
                 });
             }
             ClientboundGamePacket::ContainerClose(_close) => {}
-            ClientboundGamePacket::ContainerSetSlot(slot) =>
-            {
+            ClientboundGamePacket::ContainerSetSlot(slot) => {
                 info!("received ContainerSetSlot {:?}", slot);
             }
-            ClientboundGamePacket::OpenScreen(slot) =>
-            {
+            ClientboundGamePacket::OpenScreen(slot) => {
                 info!("received OpenScreen {:?}", slot);
             }
             ClientboundGamePacket::ContainerSetContent(_content) => {
                 handle_packet(_content);
                 let handle = ContainerHandleRef::new(_content.container_id, bot);
-                info!("container contents: {:?}",handle.contents());
-                let order_erstellen_slot : u16 = 53; 
-                handle.click(PickupClick::Left { slot: Some(order_erstellen_slot) });
-                info!("clicked the create slot");
-                let suche_slot : u16 = 46; 
-                handle.click(PickupClick::Left { slot: Some(suche_slot) });
-                tokio::time::sleep(Duration::from_secs(1)).await;
-                 info!("clicked the suche slot");
-
+                info!("container contents: {:?}", handle.contents());
+                let order_erstellen_slot: u16 = 53;
+                handle.click(PickupClick::Left {
+                    slot: Some(order_erstellen_slot),
+                });
+                info!("clicked the create slot"); //             "Order erstellen"
+                let suche_slot: u16 = 46;
+                handle.click(PickupClick::Left {
+                    slot: Some(suche_slot),
+                }); //             "Suche"
+                tokio::time::sleep(Duration::from_secs(1)).await; //after a second, the package should have sent and arrived
+                info!("container contents2: {:?}", handle.contents());
+                info!("clicked the suche slot");
+                let packed_ice: u16 = 0; //ice should be slot zero
+                handle.click(PickupClick::Left {
+                    slot: Some(packed_ice),
+                }); //press on the thing in item auswählen
+                tokio::time::sleep(Duration::from_secs(1)).await; //
+                info!("container contents3: {:?}", handle.contents());
+                let packed_ice: u16 = 6; //click order aufgeben
+                handle.click(PickupClick::Left {
+                    slot: Some(packed_ice),
+                }); //press on the thing in item auswählen
+                tokio::time::sleep(Duration::from_secs(1)).await; //
+                info!("container contents4: {:?}", handle.contents());
             }
             _ => {
                 trace!("received unknown package {:?}", packet);
             }
         },
-        _ => 
-        {
+        _ => {
             trace!("got packet {:?}", event)
-
         }
     }
 

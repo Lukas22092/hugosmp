@@ -14,14 +14,12 @@ use crate::State;
 use crate::gui::OrderGUI;
 
 pub trait Utilities {
-    fn set_up_buy_order(&self, state : &State);
+    fn set_up_buy_order(&self, state: &State);
 }
 
 impl Utilities for Client {
-    fn set_up_buy_order(&self, state : &State) 
-    {
+    fn set_up_buy_order(&self, state: &State) {
         self.chat("/order");
         info!("Requested Order Package");
     }
 }
-
