@@ -92,10 +92,19 @@ async fn main() -> AppExit {
     let account = Account::microsoft("beispielacc1@gmx.de").await.unwrap();
     info!("Logged in with Account {}", account.username());
 
-    let initial_state = State {
+    let mut initial_state = State {
         tasks : VecDeque::new(),
         game_state: Arc::new(GameState::new()),
     };
+
+    initial_state.tasks.push_back(Action::SetUpBuyOrder("packed ice".to_string()));
+
+
+
+
+
+
+
 
     ClientBuilder::new()
         .set_handler(handle)
