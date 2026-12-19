@@ -1,27 +1,18 @@
-use azalea::bevy_tasks::futures_lite::io::Empty;
-use azalea::inventory::Menu;
 use azalea::protocol::packets::game::ClientboundContainerSetContent;
-use azalea::protocol::packets::game::s_rename_item::ServerboundRenameItem;
-use azalea::registry::item::ItemStack::Present;
+use azalea::registry::item::ItemStack;
 use azalea::registry::item::components::{CustomData, CustomName, Lore};
-use azalea::{
-    Client,
-    container::{ContainerHandleRef, WaitingForInventoryOpen},
-    entity::inventory::Inventory,
-    registry::item::ItemStack,
-};
-use tracing::debug;
-use tracing::{info, instrument, trace, warn};
+use tracing::{debug, info};
 
-use crate::actions::Action::{self, SendChatMessage, SetUpBuyOrder};
-use crate::orders::Utilities;
-//This crate contains everything that counts as an action. Something like send a chat message
-
+/// Logs a readable summary of container contents from a `ContainerSetContent` packet.
+/// Useful for figuring out which slot IDs correspond to which GUI buttons/items.
 pub fn handle_packet(packet: &ClientboundContainerSetContent) {
+    let mut non_empty = 0usize;
+
     for (idx, item) in packet.items.iter().enumerate() {
         let ItemStack::Present(data) = item else {
             continue;
         };
+        non_empty += 1;
 
         let name = data
             .component_patch
@@ -43,14 +34,33 @@ pub fn handle_packet(packet: &ClientboundContainerSetContent) {
             .map(|l| l.lines.iter().map(|t| t.to_string()).collect())
             .unwrap_or_default();
 
-        if name.is_some() || secured.is_some() {
+        if name.is_some() || secured.is_some() || !lore.is_empty() {
             info!(
+                container_id = packet.container_id,
                 slot = idx,
+                kind = ?data.kind,
+                count = data.count,
                 name = ?name,
                 secured = ?secured,
                 lore = ?lore,
-                "item in ContainerSetContent"
+                "container item"
+            );
+        } else {
+            // Keep unnamed/plain items visible at debug level for slot mapping.
+            debug!(
+                container_id = packet.container_id,
+                slot = idx,
+                kind = ?data.kind,
+                count = data.count,
+                "container item (no name/lore)"
             );
         }
     }
+
+    info!(
+        container_id = packet.container_id,
+        total_slots = packet.items.len(),
+        non_empty_slots = non_empty,
+        "parsed ContainerSetContent"
+    );
 }

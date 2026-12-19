@@ -1,17 +1,7 @@
-use azalea::ecs::error::debug;
-use azalea::inventory::Menu;
-use azalea::protocol::packets::game::s_rename_item::ServerboundRenameItem;
-use azalea::{
-    Client,
-    container::{ContainerHandleRef, WaitingForInventoryOpen},
-    entity::inventory::Inventory,
-    registry::item::ItemStack,
-};
-use tracing::debug;
-use tracing::{info, instrument, trace, warn};
+use azalea::Client;
+use tracing::{info, warn};
 
 use crate::State;
-use crate::gui::OrderGUI;
 
 pub trait Utilities {
     fn set_up_buy_order(&self, state: &State);
@@ -19,7 +9,18 @@ pub trait Utilities {
 
 impl Utilities for Client {
     fn set_up_buy_order(&self, state: &State) {
-        self.chat("/order");
-        info!("Requested Order Package");
+        let command = "/order";
+        info!(
+            phase = state.phase,
+            queued_tasks = state.tasks.len(),
+            command,
+            "Sending command to open order GUI"
+        );
+        self.chat(command);
+        warn!(
+            phase = state.phase,
+            "Command sent; waiting for OpenScreen/ContainerSetContent/OpenSignEditor events to continue flow"
+        );
+        //await the package here = -> create a cuustom future ?
     }
 }
