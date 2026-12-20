@@ -1,0 +1,1 @@
+pub type ItemName = String;

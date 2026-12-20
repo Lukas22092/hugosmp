@@ -197,9 +197,7 @@ pub async fn click_and_wait_for_menu_close(
         }
     }
 
-    warn!(
-        "Server did not close the menu within {timeout_ticks} ticks after clicking slot {slot}"
-    );
+    warn!("Server did not close the menu within {timeout_ticks} ticks after clicking slot {slot}");
     false
 }
 

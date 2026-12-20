@@ -3,9 +3,9 @@ use std::fs::{self, OpenOptions};
 use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, AtomicU8, Ordering};
 
-use crate::actions::Action;
 use crate::gui::*;
 use crate::handler::handle_packet;
+use crate::tasks::Task;
 use azalea::prelude::*;
 use azalea::protocol::packets::game::{
     ClientboundGamePacket, s_sign_update::ServerboundSignUpdate,
@@ -18,11 +18,12 @@ use tracing_subscriber::{
     EnvFilter, Layer, Registry, fmt, fmt::format::FmtSpan, layer::SubscriberExt,
     util::SubscriberInitExt,
 };
-
-mod actions;
+mod buying;
 mod gui;
 mod handler;
 mod orders;
+mod tasks;
+mod types;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
@@ -62,7 +63,7 @@ impl Default for GameState {
 #[derive(Clone, Component, Default)]
 pub struct State {
     pub game_state: Arc<GameState>,
-    pub tasks: VecDeque<Action>,
+    pub Tasks: VecDeque<Task>,
     pub order: Order,
 }
 
@@ -134,13 +135,14 @@ async fn main() -> AppExit {
     info!(username = %account.username(), "Authenticated account");
 
     let mut initial_state = State {
-        tasks: VecDeque::new(),
+        Tasks: VecDeque::new(),
         game_state: Arc::new(GameState::new()),
         order: Order::new("packed ice", 100).with_price_per_item(41),
     };
-    initial_state.tasks.push_back(Action::SetUpBuyOrder(
-        initial_state.order.item().to_string(),
-    ));
+
+    initial_state
+        .Tasks
+        .push_back(Task::SetUpBuyOrder(initial_state.order.item().to_string()));
 
     let server = "hugosmp.net";
     info!(server, "Connecting to server");

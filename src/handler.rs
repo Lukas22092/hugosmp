@@ -1,7 +1,46 @@
+use std::collections::VecDeque;
+
+use azalea::error;
 use azalea::protocol::packets::game::ClientboundContainerSetContent;
 use azalea::registry::item::ItemStack;
 use azalea::registry::item::components::{CustomData, CustomName, Lore};
-use tracing::{debug, info};
+use tracing::{debug, error, info, warn};
+
+use crate::tasks::Task::{self, NoTask, SetUpBuyOrder};
+
+pub struct TaskExecuter {
+    task_quere: VecDeque<Task>, //Probably make this atomic soon.
+    current_task: Task,
+}
+
+impl TaskExecuter {
+    pub fn new() -> Self {
+        Self {
+            task_quere: VecDeque::new(),
+            current_task: NoTask,
+        }
+    }
+    pub fn execute(&mut self) {
+        self.current_task = self
+            .task_quere
+            .pop_back()
+            .expect("tried popping from an empty VecDeque");
+        match self.current_task {
+            /* TODO: Instead of this, use a dedicated Event handler struct ?.  */
+            SetUpBuyOrder(ref task) => {}
+
+            _ => error!("No Handler for '{:?}' available", &self.current_task),
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn idk() {}
+}
 
 /// Logs a readable summary of container contents from a `ContainerSetContent` packet.
 /// Useful for figuring out which slot IDs correspond to which GUI buttons/items.
