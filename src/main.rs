@@ -1,20 +1,17 @@
 use std::collections::VecDeque;
 use std::fs::{self, OpenOptions};
 use std::sync::Arc;
-use std::sync::atomic::AtomicBool;
+use std::sync::atomic::{AtomicBool, AtomicU8, Ordering};
 
 use crate::actions::Action;
 use crate::gui::*;
 use crate::handler::handle_packet;
-use azalea::container::ContainerHandleRef;
-use azalea::inventory::operations::PickupClick;
 use azalea::prelude::*;
 use azalea::protocol::packets::game::{
     ClientboundGamePacket, s_sign_update::ServerboundSignUpdate,
 };
 use azalea::registry::item::ItemStack;
 use orders::*;
-use tokio::sync::{Mutex, oneshot};
 use tokio::time::Duration;
 use tracing::{debug, info, trace, warn};
 use tracing_subscriber::{
@@ -26,23 +23,39 @@ mod actions;
 mod gui;
 mod handler;
 mod orders;
-use std::sync::atomic::Ordering::{self, Relaxed};
-#[derive(Default)]
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u8)]
+enum SignStage {
+    /// Item search query, opened by the "Suche" button.
+    Search = 0,
+    /// Amount of items to order, opened by clicking the result item.
+    Amount = 1,
+    /// Price to pay per item, opened after submitting the amount.
+    Price = 2,
+    /// No more sign editors expected for this order.
+    Done = 3,
+}
+
 struct GameState {
-    order_gui: OrderGUI,
-    auction_gui: AuctionGUI,
     is_spawned: AtomicBool,
-    pending_screen: Mutex<Option<oneshot::Sender<u8>>>,
+    order_started: AtomicBool,
+    sign_stage: AtomicU8,
 }
 
 impl GameState {
-    pub fn new() -> Self {
+    fn new() -> Self {
         Self {
-            order_gui: OrderGUI::new(),
-            auction_gui: AuctionGUI::new(),
             is_spawned: AtomicBool::new(false),
-            pending_screen: Mutex::new(None),
+            order_started: AtomicBool::new(false),
+            sign_stage: AtomicU8::new(SignStage::Search as u8),
         }
+    }
+}
+
+impl Default for GameState {
+    fn default() -> Self {
+        Self::new()
     }
 }
 
@@ -50,12 +63,22 @@ impl GameState {
 pub struct State {
     pub game_state: Arc<GameState>,
     pub tasks: VecDeque<Action>,
-    pub phase: u16,
+    pub order: Order,
+}
+
+impl State {
+    fn sign_stage(&self) -> SignStage {
+        match self.game_state.sign_stage.load(Ordering::SeqCst) {
+            0 => SignStage::Search,
+            1 => SignStage::Amount,
+            2 => SignStage::Price,
+            _ => SignStage::Done,
+        }
+    }
 }
 
 fn make_filter() -> EnvFilter {
     EnvFilter::try_from_default_env().unwrap_or_else(|_| {
-        // Keep our own crate verbose; keep Azalea mostly quiet except useful client/packet signals.
         EnvFilter::new(
             "info,mc=debug,azalea_client=info,azalea=warn,azalea_core=warn,azalea_entity=warn,azalea_protocol=warn,azalea_client::plugins::packet::game::events=debug",
         )
@@ -98,11 +121,9 @@ async fn main() -> AppExit {
         .with(file_layer)
         .init();
 
-    let env_filter = std::env::var("RUST_LOG").unwrap_or_else(|_| "(default filter)".to_string());
     info!(
         version = env!("CARGO_PKG_VERSION"),
         log_file = "logs/bot.log",
-        rust_log = %env_filter,
         "Starting mc bot"
     );
 
@@ -112,20 +133,14 @@ async fn main() -> AppExit {
         .expect("Microsoft auth failed");
     info!(username = %account.username(), "Authenticated account");
 
-    let phase = 1;
     let mut initial_state = State {
         tasks: VecDeque::new(),
         game_state: Arc::new(GameState::new()),
-        phase,
+        order: Order::new("packed ice", 100).with_price_per_item(41),
     };
-
-    let initial_task = Action::SetUpBuyOrder("packed ice".to_string());
-    info!(
-        ?initial_task,
-        phase = initial_state.phase,
-        "Queueing initial task"
-    );
-    initial_state.tasks.push_back(initial_task);
+    initial_state.tasks.push_back(Action::SetUpBuyOrder(
+        initial_state.order.item().to_string(),
+    ));
 
     let server = "hugosmp.net";
     info!(server, "Connecting to server");
@@ -149,40 +164,87 @@ async fn handle(bot: Client, event: Event, mut state: State) -> eyre::Result<()>
             info!("Logged in to server, waiting for spawn...");
         }
         Event::Spawn => {
-            debug!(
-                "is_spawned has the value {:.?}",
-                state.game_state.is_spawned
-            );
-            if state.game_state.is_spawned.swap(true, Relaxed) {
+            if state.game_state.is_spawned.swap(true, Ordering::SeqCst) {
                 debug!("Spawn already handled; skipping startup flow");
                 return Ok(());
             }
-            info!(phase = state.phase, "Successfully spawned");
-            state.game_state.is_spawned.store(true, Relaxed);
-            let (tx, rx) = oneshot::channel::<u8>();
-            *state.game_state.pending_screen.lock().await = Some(tx);
-            info!(phase = state.phase, "Starting buy-order setup flow");
+            info!("Successfully spawned");
 
-            bot.set_up_buy_order(&state);
+            // The server sends its final login `ContainerClose` around the same
+            // time the first GUI opens. Let login packets settle first.
+            tokio::time::sleep(Duration::from_secs(2)).await;
 
-            tokio::spawn(async move {
-                match tokio::time::timeout(Duration::from_secs(5), rx).await {
-                    Ok(Ok(container_id)) => info!(container_id, "Order GUI opened"),
-                    _ => warn!("Timed out waiting for OpenScreen"),
+            if state.game_state.order_started.swap(true, Ordering::SeqCst) {
+                warn!("order flow already started; ignoring this spawn");
+                return Ok(());
+            }
+
+            // --- Stage 1: open the order GUI with the item in the command ---
+            let handle = match state.order.get_order_handle(&bot).await {
+                Some(handle) => handle,
+                None => {
+                    warn!("could not open the order GUI");
+                    return Ok(());
                 }
-            });
+            };
+            log_container(&handle, "order GUI");
 
-            info!(
-                phase = state.phase,
-                "set_up_buy_order() returned (chat command sent)"
-            );
+            // --- Stage 2: "Order erstellen" (slot 53) opens the item picker ---
+            let handle = match click_and_wait_for_menu(&bot, &handle, 53, 40).await {
+                Some(handle) => handle,
+                None => {
+                    warn!("could not open the buy-order menu");
+                    return Ok(());
+                }
+            };
+            log_container(&handle, "item selection menu");
+
+            // --- Stage 3: "Suche" (slot 46) opens the search sign ---
+            // Clicking an item slot here would directly select that item
+            // (slot 6 is wooden slabs); "Suche" is the correct button.
+            let handle = match click_and_wait_for_menu(&bot, &handle, 46, 100).await {
+                Some(handle) => handle,
+                None => {
+                    warn!("could not open the search results menu");
+                    return Ok(());
+                }
+            };
+            log_container(&handle, "search results menu");
+
+            // --- Stage 4: click the first result (slot 0) -> amount/price signs ---
+            state
+                .game_state
+                .sign_stage
+                .store(SignStage::Amount as u8, Ordering::SeqCst);
+            info!("clicking result slot 0 to start amount/price signs");
+            let handle = match click_and_wait_for_menu(&bot, &handle, 0, 100).await {
+                Some(handle) => handle,
+                None => {
+                    warn!("could not finish the amount/price sign flow");
+                    return Ok(());
+                }
+            };
+            log_container(&handle, "confirmation menu");
+
+            // --- Stage 5: "Order aufgeben" (slot 6) places the order ---
+            info!("clicking final confirmation slot 6");
+            if click_and_wait_for_menu_close(&bot, &handle, 6, 100).await {
+                info!("order confirmed; order flow complete");
+            } else {
+                warn!("could not confirm the order");
+            }
         }
         Event::Disconnect(reason) => {
             warn!(?reason, "Disconnected from server");
-            state.game_state.is_spawned.store(false, Relaxed);
+            state.game_state.is_spawned.store(false, Ordering::SeqCst);
         }
         Event::Chat(m) => {
-            info!(message = m.message().to_string(), "Chat message received");
+            let message = m.message().to_string();
+            if message.contains("Order erstellt") {
+                info!(%message, "Order creation confirmed by server");
+            } else {
+                trace!(message, "Chat message received");
+            }
         }
         Event::Tick => {
             // Keep tick silent to avoid log spam.
@@ -190,179 +252,65 @@ async fn handle(bot: Client, event: Event, mut state: State) -> eyre::Result<()>
 
         Event::Packet(packet) => match packet.as_ref() {
             ClientboundGamePacket::OpenSignEditor(sign) => {
-                info!("OpenSignEditor opened");
+                let stage = state.sign_stage();
+                info!(
+                    ?stage,
+                    pos = ?sign.pos,
+                    slot = ?sign.slot,
+                    "Sign editor opened"
+                );
 
-                let lines = match state.phase {
-                    1 => [
-                        "packed ice".to_string(),
+                // The server needs a moment to finish opening the editor
+                // before it accepts the text update.
+                tokio::time::sleep(Duration::from_millis(250)).await;
+
+                let lines: [String; 4] = match stage {
+                    SignStage::Search => [
+                        state.order.item().to_string(),
+                        "^^^^^^^^^^^^^^^".to_string(),
+                        "Item suchen".to_string(),
+                        String::new(),
+                    ],
+                    SignStage::Amount => [
+                        state.order.amount().to_string(),
                         String::new(),
                         String::new(),
                         String::new(),
                     ],
-                    2 => [
-                        "10".to_string(),
+                    SignStage::Price => [
+                        state.order.price_per_item().to_string(),
                         String::new(),
                         String::new(),
                         String::new(),
                     ],
-                    3 => [
-                        "10".to_string(),
-                        String::new(),
-                        String::new(),
-                        String::new(),
-                    ],
-                    _ => {
-                        warn!(
-                            phase = state.phase,
-                            pos = ?sign.pos,
-                            slot = ?sign.slot,
-                            "Received sign editor in unexpected phase; leaving sign empty"
-                        );
-                        [String::new(), String::new(), String::new(), String::new()]
+                    SignStage::Done => {
+                        warn!("unexpected sign editor after the order flow finished");
+                        return Ok(());
                     }
                 };
 
-                info!(
-                    phase = state.phase,
-                    pos = ?sign.pos,
-                    slot = ?sign.slot,
-                    ?lines,
-                    "Received OpenSignEditor; sending sign update"
-                );
-
+                debug!(?stage, ?lines, "submitting sign text");
                 bot.write_packet(ServerboundSignUpdate {
                     pos: sign.pos,
                     lines,
                     slot: sign.slot,
                 });
 
-                if (1..=3).contains(&state.phase) {
-                    state.phase += 1;
-                    info!(next_phase = state.phase, "Advanced sign-input phase");
-                }
-            }
-            ClientboundGamePacket::ContainerClose(close) => {
-                info!(container_id = close.container_id, "Container closed");
-            }
-            ClientboundGamePacket::ContainerSetSlot(slot) => {
-                debug!(
-                    container_id = slot.container_id,
-                    state_id = slot.state_id,
-                    slot = slot.slot,
-                    item = ?slot.item_stack,
-                    "Received ContainerSetSlot"
-                );
-            }
-            ClientboundGamePacket::OpenScreen(screen) => {
-                info!(
-                    container_id = screen.container_id,
-                    menu_type = ?screen.menu_type,
-                    title = %screen.title,
-                    "Received OpenScreen"
-                );
-                if let Some(tx) = state.game_state.pending_screen.lock().await.take() {
-                    let _ = tx.send(screen.container_id as u8);
+                match stage {
+                    SignStage::Amount => state
+                        .game_state
+                        .sign_stage
+                        .store(SignStage::Price as u8, Ordering::SeqCst),
+                    SignStage::Price => state
+                        .game_state
+                        .sign_stage
+                        .store(SignStage::Done as u8, Ordering::SeqCst),
+                    SignStage::Search | SignStage::Done => {}
                 }
             }
             ClientboundGamePacket::ContainerSetContent(content) => {
-                info!(
-                    container_id = content.container_id,
-                    state_id = content.state_id,
-                    item_count = content.items.len(),
-                    carried_item = ?content.carried_item,
-                    "Received ContainerSetContent"
-                );
-                info!("HANDLE CONTENT IS THERE");
-                //handle_packet(content);
-                let container = ContainerHandleRef::new(content.container_id, bot.clone());
-                let contents = container.contents();
-                let filled_slots = contents
-                    .as_ref()
-                    .map(|items| {
-                        items
-                            .iter()
-                            .filter(|i| !matches!(i, ItemStack::Empty))
-                            .count()
-                    })
-                    .unwrap_or(0);
-                info!(
-                    container_id = content.container_id,
-                    has_contents = contents.is_some(),
-                    filled_slots,
-                    "Container contents snapshot before clicks"
-                );
-                debug!(
-                    container_id = content.container_id,
-                    ?contents,
-                    "Full container contents"
-                );
-
-                let order_erstellen_slot: u16 = 44;
-                info!(
-                    container_id = content.container_id,
-                    slot = order_erstellen_slot,
-                    "Clicking 'Order erstellen' slot"
-                );
-                container.click(PickupClick::Left {
-                    slot: Some(order_erstellen_slot),
-                });
-                info!("Container Contents {:.?}",container.contents());
-
-                let suche_slot: u16 = 53;
-                info!(
-                    container_id = content.container_id,
-                    slot = suche_slot,
-                    "Clicking 'Suche' slot"
-                );
-                container.click(PickupClick::Left {
-                    slot: Some(suche_slot),
-                });
-                info!("Container Contents2 {:.?}",container.contents());
-
-                tokio::time::sleep(Duration::from_secs(1)).await;
-                let contents_after_search = container.contents();
-                info!(
-                    container_id = content.container_id,
-                    has_contents = contents_after_search.is_some(),
-                    "Container contents after search click + 1s wait"
-                );
-                debug!(container_id = content.container_id, contents = ?contents_after_search, "Full contents after search");
-
-                let packed_ice_slot: u16 = 0;
-                info!(
-                    container_id = content.container_id,
-                    slot = packed_ice_slot,
-                    "Clicking item-selection slot (expected packed ice)"
-                );
-                container.click(PickupClick::Left {
-                    slot: Some(packed_ice_slot),
-                });
-                tokio::time::sleep(Duration::from_secs(1)).await;
-                let contents_after_item = container.contents();
-                info!(
-                    container_id = content.container_id,
-                    has_contents = contents_after_item.is_some(),
-                    "Container contents after item click + 1s wait"
-                );
-                debug!(container_id = content.container_id, contents = ?contents_after_item, "Full contents after item click");
-
-                let confirm_slot: u16 = 6;
-                info!(
-                    container_id = content.container_id,
-                    slot = confirm_slot,
-                    "Clicking confirm/order-submit slot"
-                );
-                container.click(PickupClick::Left {
-                    slot: Some(confirm_slot),
-                });
-                tokio::time::sleep(Duration::from_secs(1)).await;
-                let contents_after_confirm = container.contents();
-                info!(
-                    container_id = content.container_id,
-                    has_contents = contents_after_confirm.is_some(),
-                    "Container contents after confirm click + 1s wait"
-                );
-                debug!(container_id = content.container_id, contents = ?contents_after_confirm, "Full contents after confirm");
+                // Detailed slot dump for diagnosing GUI layouts.
+                handle_packet(content);
             }
             other => {
                 trace!(packet = ?other, "Received unhandled game packet");
@@ -374,4 +322,20 @@ async fn handle(bot: Client, event: Event, mut state: State) -> eyre::Result<()>
     }
 
     Ok(())
+}
+
+fn log_container(handle: &azalea::container::ContainerHandleRef, label: &str) {
+    info!(
+        container_id = handle.id(),
+        title = ?handle.title(),
+        "new menu: {label}"
+    );
+    if let Some(contents) = handle.contents() {
+        for (index, slot) in contents.iter().enumerate() {
+            let ItemStack::Present(item) = slot else {
+                continue;
+            };
+            debug!(slot = index, kind = ?item.kind, count = item.count, "menu item");
+        }
+    }
 }
